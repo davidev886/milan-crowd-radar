@@ -1,58 +1,58 @@
 [
  {
-  "date": "2026-11-30",
-  "headline": "Quiet Monday; no big events found",
-  "taxi": "Normal weekday demand.",
-  "linate": "Usual Monday business traffic.",
-  "weather": "Cloudy, dry, 5–8°C"
- },
- {
   "date": "2026-12-01",
-  "headline": "Inter – Genoa in the Coppa Italia at 20:00",
+  "headline": "Inter – Genoa in the Coppa Italia at 20:00; otherwise a quiet Tuesday",
   "taxi": "San Siro exits ~22:00; smaller cup crowd.",
   "linate": "Usual Tuesday business traffic.",
-  "weather": "Sunny, 3–9°C"
+  "weather": "Partly cloudy, dry, 1–6°C"
  },
  {
   "date": "2026-12-02",
   "headline": "Quiet Wednesday before the EACVI congress and Friday's general strike",
   "taxi": "Normal weekday demand.",
   "linate": "First EACVI cardiology delegates may arrive in the evening.",
-  "weather": "Sun after cloudy start, 0–6°C"
+  "weather": "Dry, 0–6°C"
  },
  {
   "date": "2026-12-03",
   "headline": "EACVI cardiology congress opens at MiCo; rail strike starts at 21:00",
   "taxi": "CityLife morning arrivals and ~18:00 exits; station ranks busy from ~20:00 as people beat the 21:00 rail stop.",
   "linate": "International delegates arriving; some travellers flying earlier to avoid Friday's strike.",
-  "weather": "Coldest day, fog then sun, -2–5°C"
+  "weather": "Cold, 0–6°C"
  },
  {
   "date": "2026-12-04",
-  "headline": "General strike: trains, flights and ATM disrupted, with EACVI at MiCo",
-  "taxi": "Very high demand all day; ATM at risk 08:45–15:00 and after 18:00, so mid-morning and evening are worst, especially at stations.",
+  "headline": "General strike confirmed: trains, flights and ATM disrupted, with EACVI at MiCo",
+  "taxi": "Very high demand all day; ATM at risk 08:45–15:00 and after 18:00, march from Largo Cairoli 09:30; worst mid-morning and evening, especially at stations.",
   "linate": "Air strike all day; only flights 07–10 and 18–21 guaranteed; M4 may stop. Expect cancellations and rebooking queues.",
-  "weather": "Fog then sun, 0–8°C"
+  "weather": "Cold, 0–6°C"
  },
  {
   "date": "2026-12-05",
   "headline": "Artigiano in Fiera opens at Rho as the Sant'Ambrogio long weekend starts; Shiva at Unipol Dome",
   "taxi": "Rho all day and at late-evening close; Santa Giulia exits ~23:00; CityLife EACVI exits.",
   "linate": "Long-weekend arrivals, strike-delayed travellers and EACVI delegates leaving; busy all day.",
-  "weather": "Sunny, 1–8°C"
+  "weather": "Cold, -1–5°C"
  },
  {
   "date": "2026-12-06",
   "headline": "Artigiano in Fiera Sunday crowds plus AC Milan – Parma at 20:45 in the long weekend",
   "taxi": "Rho all day and at close; San Siro exits ~22:45.",
   "linate": "Long-weekend visitors still arriving; moderate.",
-  "weather": "Some cloud, dry, 1–7°C"
+  "weather": "Cold, -2–4°C"
  },
  {
   "date": "2026-12-07",
-  "headline": "Sant'Ambrogio: Prima della Scala at 18:00, Artigiano in Fiera and Il Volo at Assago",
+  "headline": "Sant'Ambrogio: Prima della Scala at 18:00 (CUB strike called at La Scala), Artigiano in Fiera and Il Volo at Assago",
   "taxi": "Centre around La Scala before 18:00 and after ~22:00; Rho at close; Assago exits ~23:00.",
   "linate": "Holiday traffic; long-weekend visitors and opera-night guests.",
+  "weather": "Cold, -2–3°C"
+ },
+ {
+  "date": "2026-12-08",
+  "headline": "Immacolata holiday ends the long weekend; Artigiano in Fiera at Rho",
+  "taxi": "Rho all day; stations and Linate in the evening as visitors head home.",
+  "linate": "Busy departures from afternoon as the long weekend ends.",
   "weather": ""
  }
 ]

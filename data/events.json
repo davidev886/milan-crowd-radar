@@ -186,8 +186,8 @@
   "linate": 4,
   "peak": "ATM at risk 08:45–15:00 and from 18:00; rail guaranteed 06–09 / 18–21; flights guaranteed 07–10 / 18–21",
   "tip": "Expect taxi queues at Centrale/Cadorna and Linate, worst mid-morning and evening when metro (incl. M4 to Linate) may stop. Check atm.it the day before.",
-  "status": "In MIT strike register",
-  "source": "https://www.missionline.it/sciopero-mezzi-pubblici-bus-metro-taxi-dicembre-2026/"
+  "status": "In MIT strike register; confirmed 30 Nov",
+  "source": "https://www.ilfattoquotidiano.it/2026/11/30/sciopero-generale-4-dicembre-trasporti-notizie/8588119/"
  },
  {
   "id": "artigiano",
@@ -299,8 +299,8 @@
   "taxi": 3,
   "linate": 3,
   "peak": "Arrivals 16:30–18:00; exit ~22:00",
-  "tip": "Road closures around Piazza della Scala; VIP arrivals via Linate",
-  "status": "Confirmed",
+  "tip": "Road closures around Piazza della Scala; VIP arrivals via Linate. CUB has called a strike at La Scala for 7 Dec; check the theatre for changes.",
+  "status": "Confirmed; CUB strike called at La Scala",
   "source": "https://pixidia.com/?p=81372"
  },
  {
