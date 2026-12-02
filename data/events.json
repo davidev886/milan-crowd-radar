@@ -403,7 +403,7 @@
   "start": "2026-12-13",
   "end": "2026-12-13",
   "when": "Sun 13 Dec",
-  "time": "15:00",
+  "time": "15:00 (tickets page says 14:00)",
   "name": "Inter – Torino (Serie A)",
   "venue": "San Siro",
   "zone": "San Siro (W)",
@@ -414,7 +414,7 @@
   "linate": 1,
   "peak": "17:00 – 18:30",
   "tip": "Last day of Artigiano in Fiera: west side busy all afternoon",
-  "status": "Confirmed",
+  "status": "Time TBC",
   "source": "https://www.inter.it/it/notizie/serie-a-2026-27-calendario-anticipi-posticipi-girone-andata"
  },
  {
@@ -587,6 +587,25 @@
   "tip": "Book a ride home from Assago before the encore; M2 Assago Forum gets crowded.",
   "status": "Confirmed",
   "source": "https://www.songkick.com/concerts/43400101-cesare-cremonini-at-unipol-forum"
+ },
+ {
+  "id": "inter_lazio_supercoppa",
+  "start": "2026-12-22",
+  "end": "2026-12-22",
+  "when": "Tue 22 Dec",
+  "time": "21:00",
+  "name": "Inter – Lazio (Supercoppa)",
+  "venue": "San Siro",
+  "zone": "San Siro (W)",
+  "category": "Football",
+  "crowd": "~70,000",
+  "outside": "Medium",
+  "taxi": 4,
+  "linate": 2,
+  "peak": "Exits ~23:00",
+  "tip": "Avoid San Siro area 19:30–21:00 and after 22:50.",
+  "status": "Confirmed",
+  "source": "https://www.inter.it/en/news/inter-schedule-tickets-matches-november-december-san-siro"
  },
  {
   "id": "pezzali_20261222",
@@ -764,7 +783,7 @@
   "start": "2027-01-03",
   "end": "2027-01-03",
   "when": "Sun 3 Jan",
-  "time": "12:30",
+  "time": "11:30",
   "name": "Inter – Sassuolo (Serie A)",
   "venue": "San Siro",
   "zone": "San Siro (W)",
@@ -776,7 +795,7 @@
   "peak": "Arrivals 10:30–12:30, exits 14:30–15:30",
   "tip": "Allow extra time around San Siro; M5 gets crowded after the match.",
   "status": "Confirmed",
-  "source": "https://www.fantamaster.it/seriea-anticipi-posticipi-date-orari-programmazione-tv-dalla-12-alla-19-giornata/"
+  "source": "https://www.inter.it/it/tickets"
  },
  {
   "id": "pezzali_20270103",
@@ -872,6 +891,44 @@
   "tip": "Big away following; avoid San Siro area after the final whistle, use M5 or walk out before calling a taxi.",
   "status": "Confirmed",
   "source": "https://www.juventus.com/it/news/articoli/serie-a-2026-27-anticipi-e-posticipi-dalla-giornata-tredici-alla-diciannove"
+ },
+ {
+  "id": "inter_liverpool",
+  "start": "2027-01-19",
+  "end": "2027-01-19",
+  "when": "Tue 19 Jan",
+  "time": "20:00 (TBC)",
+  "name": "Inter – Liverpool (Champions League)",
+  "venue": "San Siro",
+  "zone": "San Siro (W)",
+  "category": "Football",
+  "crowd": "~75,000",
+  "outside": "High",
+  "taxi": 4,
+  "linate": 4,
+  "peak": "Exits ~22:00",
+  "tip": "English fans fly in that day and leave the next morning; Linate busy both days.",
+  "status": "Time TBC",
+  "source": "https://www.inter.it/it/tickets"
+ },
+ {
+  "id": "inter_venezia",
+  "start": "2027-01-24",
+  "end": "2027-01-24",
+  "when": "Sun 24 Jan",
+  "time": "14:00 (TBC)",
+  "name": "Inter – Venezia (Serie A)",
+  "venue": "San Siro",
+  "zone": "San Siro (W)",
+  "category": "Football",
+  "crowd": "~70,000",
+  "outside": "Medium",
+  "taxi": 4,
+  "linate": 1,
+  "peak": "Exits ~16:00",
+  "tip": "Date and time not yet confirmed.",
+  "status": "Date TBC",
+  "source": "https://www.inter.it/it/tickets"
  },
  {
   "id": "nothing_but_thieves_20270124",

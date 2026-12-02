@@ -1,12 +1,5 @@
 [
  {
-  "date": "2026-12-01",
-  "headline": "Inter – Genoa in the Coppa Italia at 20:00; otherwise a quiet Tuesday",
-  "taxi": "San Siro exits ~22:00; smaller cup crowd.",
-  "linate": "Usual Tuesday business traffic.",
-  "weather": "Partly cloudy, dry, 1–6°C"
- },
- {
   "date": "2026-12-02",
   "headline": "Quiet Wednesday before the EACVI congress and Friday's general strike",
   "taxi": "Normal weekday demand.",
@@ -53,6 +46,13 @@
   "headline": "Immacolata holiday ends the long weekend; Artigiano in Fiera at Rho",
   "taxi": "Rho all day; stations and Linate in the evening as visitors head home.",
   "linate": "Busy departures from afternoon as the long weekend ends.",
+  "weather": ""
+ },
+ {
+  "date": "2026-12-09",
+  "headline": "Artigiano in Fiera continues at Rho on a normal Wednesday after the long weekend",
+  "taxi": "Rho at evening close; otherwise normal weekday demand.",
+  "linate": "Business travel resumes; moderate.",
   "weather": ""
  }
 ]
