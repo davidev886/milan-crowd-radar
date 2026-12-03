@@ -19,44 +19,6 @@
   "source": "https://www.micomilano.it/en/events"
  },
  {
-  "id": "inter_stuttgart",
-  "start": "2026-11-25",
-  "end": "2026-11-25",
-  "when": "Wed 25 Nov",
-  "time": "21:00",
-  "name": "Inter – Stuttgart (Champions League)",
-  "venue": "San Siro",
-  "zone": "San Siro (W)",
-  "category": "Football",
-  "crowd": "~70,000 incl. German away fans",
-  "outside": "High",
-  "taxi": 4,
-  "linate": 3,
-  "peak": "23:00 – 00:30",
-  "tip": "Away fans fly in on match day (Malpensa, Bergamo, Linate)",
-  "status": "Confirmed",
-  "source": "https://www.inter.it/it/notizie/serie-a-2026-27-calendario-anticipi-posticipi-girone-andata"
- },
- {
-  "id": "paky_20261125",
-  "start": "2026-11-25",
-  "end": "2026-11-25",
-  "when": "Wed 25 Nov",
-  "time": "Evening",
-  "name": "Paky",
-  "venue": "Unipol Forum Assago",
-  "zone": "Assago (SW)",
-  "category": "Concert",
-  "crowd": "~10,000",
-  "outside": "Low",
-  "taxi": 2,
-  "linate": 1,
-  "peak": "Exit ~23:30",
-  "tip": "Same night as Inter – Stuttgart at San Siro",
-  "status": "Confirmed (moved from 29 Jun)",
-  "source": "https://www.jambase.com/show/paky-unipol-forum-20261125?source=ea"
- },
- {
   "id": "siot",
   "start": "2026-11-26",
   "end": "2026-11-28",
@@ -186,8 +148,8 @@
   "linate": 4,
   "peak": "ATM at risk 08:45–15:00 and from 18:00; rail guaranteed 06–09 / 18–21; flights guaranteed 07–10 / 18–21",
   "tip": "Expect taxi queues at Centrale/Cadorna and Linate, worst mid-morning and evening when metro (incl. M4 to Linate) may stop. Check atm.it the day before.",
-  "status": "In MIT strike register; confirmed 30 Nov",
-  "source": "https://www.ilfattoquotidiano.it/2026/11/30/sciopero-generale-4-dicembre-trasporti-notizie/8588119/"
+  "status": "In MIT strike register; confirmed 2 Dec",
+  "source": "https://moveo.telepass.com/sciopero-generale-4-dicembre-2026-milano/"
  },
  {
   "id": "artigiano",
@@ -453,7 +415,7 @@
   "peak": "08:00–22:00",
   "tip": "Plan Linate trips by M4 or shuttle; book airport transfers early.",
   "status": "Announced",
-  "source": "https://www.quotidianomotori.com/mobilita-urbana/scioperi-novembre-2026-treni-aerei-tpl-calendario/"
+  "source": "https://www.missionline.it/sciopero-mezzi-pubblici-bus-metro-taxi-dicembre-2026/"
  },
  {
   "id": "cremonini_20261216",

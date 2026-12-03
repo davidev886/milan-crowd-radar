@@ -1,58 +1,58 @@
 [
  {
-  "date": "2026-12-02",
-  "headline": "Quiet Wednesday before the EACVI congress and Friday's general strike",
-  "taxi": "Normal weekday demand.",
-  "linate": "First EACVI cardiology delegates may arrive in the evening.",
-  "weather": "Dry, 0–6°C"
- },
- {
   "date": "2026-12-03",
-  "headline": "EACVI cardiology congress opens at MiCo; rail strike starts at 21:00",
-  "taxi": "CityLife morning arrivals and ~18:00 exits; station ranks busy from ~20:00 as people beat the 21:00 rail stop.",
-  "linate": "International delegates arriving; some travellers flying earlier to avoid Friday's strike.",
-  "weather": "Cold, 0–6°C"
+  "headline": "EACVI cardiology congress opens at MiCo; general strike starts on the railways at 21:00",
+  "taxi": "CityLife morning arrivals and ~18:00 exits; stations busy from ~19:30 as people catch the last trains (must arrive by 22:00).",
+  "linate": "International delegates arriving; some travellers flying today to dodge Friday's strike.",
+  "weather": "Cloudy morning, clear evening, -2–7°C"
  },
  {
   "date": "2026-12-04",
-  "headline": "General strike confirmed: trains, flights and ATM disrupted, with EACVI at MiCo",
-  "taxi": "Very high demand all day; ATM at risk 08:45–15:00 and after 18:00, march from Largo Cairoli 09:30; worst mid-morning and evening, especially at stations.",
-  "linate": "Air strike all day; only flights 07–10 and 18–21 guaranteed; M4 may stop. Expect cancellations and rebooking queues.",
-  "weather": "Cold, 0–6°C"
+  "headline": "General strike: Trenord stopped until 21:00, ATM at risk 08:45–15:00 and from 18:00, flights disrupted; EACVI at MiCo",
+  "taxi": "Very high demand all day, worst mid-morning and after 18:00; stations and CityLife. ATM guaranteed only to 08:45 and 15:00–18:00.",
+  "linate": "Air strike: expect cancellations and rebooking queues; M4 at risk outside guaranteed bands.",
+  "weather": "Fog, -2–8°C"
  },
  {
   "date": "2026-12-05",
   "headline": "Artigiano in Fiera opens at Rho as the Sant'Ambrogio long weekend starts; Shiva at Unipol Dome",
-  "taxi": "Rho all day and at late-evening close; Santa Giulia exits ~23:00; CityLife EACVI exits.",
+  "taxi": "Rho all day and at late-evening close; Santa Giulia exits ~23:00; CityLife as EACVI ends.",
   "linate": "Long-weekend arrivals, strike-delayed travellers and EACVI delegates leaving; busy all day.",
-  "weather": "Cold, -1–5°C"
+  "weather": "Scattered cloud, -2–6°C"
  },
  {
   "date": "2026-12-06",
   "headline": "Artigiano in Fiera Sunday crowds plus AC Milan – Parma at 20:45 in the long weekend",
   "taxi": "Rho all day and at close; San Siro exits ~22:45.",
   "linate": "Long-weekend visitors still arriving; moderate.",
-  "weather": "Cold, -2–4°C"
+  "weather": "Scattered cloud, -2–5°C"
  },
  {
   "date": "2026-12-07",
-  "headline": "Sant'Ambrogio: Prima della Scala at 18:00 (CUB strike called at La Scala), Artigiano in Fiera and Il Volo at Assago",
+  "headline": "Sant'Ambrogio: Prima della Scala at 18:00, Artigiano in Fiera and Il Volo at Assago",
   "taxi": "Centre around La Scala before 18:00 and after ~22:00; Rho at close; Assago exits ~23:00.",
   "linate": "Holiday traffic; long-weekend visitors and opera-night guests.",
-  "weather": "Cold, -2–3°C"
+  "weather": "Hazy, -2–3°C"
  },
  {
   "date": "2026-12-08",
   "headline": "Immacolata holiday ends the long weekend; Artigiano in Fiera at Rho",
   "taxi": "Rho all day; stations and Linate in the evening as visitors head home.",
   "linate": "Busy departures from afternoon as the long weekend ends.",
-  "weather": ""
+  "weather": "Partly cloudy, -2–2°C"
  },
  {
   "date": "2026-12-09",
   "headline": "Artigiano in Fiera continues at Rho on a normal Wednesday after the long weekend",
   "taxi": "Rho at evening close; otherwise normal weekday demand.",
   "linate": "Business travel resumes; moderate.",
+  "weather": ""
+ },
+ {
+  "date": "2026-12-10",
+  "headline": "AC Milan – Sunderland (Europa League) at 21:00 and Artigiano in Fiera at Rho",
+  "taxi": "Rho at evening close; San Siro arrivals from ~19:30 and exits ~23:00.",
+  "linate": "English away fans arriving during the day; moderate.",
   "weather": ""
  }
 ]
