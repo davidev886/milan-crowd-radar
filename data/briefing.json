@@ -1,58 +1,58 @@
 [
  {
-  "date": "2026-12-03",
-  "headline": "EACVI cardiology congress opens at MiCo; general strike starts on the railways at 21:00",
-  "taxi": "CityLife morning arrivals and ~18:00 exits; stations busy from ~19:30 as people catch the last trains (must arrive by 22:00).",
-  "linate": "International delegates arriving; some travellers flying today to dodge Friday's strike.",
-  "weather": "Cloudy morning, clear evening, -2–7°C"
- },
- {
   "date": "2026-12-04",
-  "headline": "General strike: Trenord stopped until 21:00, ATM at risk 08:45–15:00 and from 18:00, flights disrupted; EACVI at MiCo",
-  "taxi": "Very high demand all day, worst mid-morning and after 18:00; stations and CityLife. ATM guaranteed only to 08:45 and 15:00–18:00.",
-  "linate": "Air strike: expect cancellations and rebooking queues; M4 at risk outside guaranteed bands.",
-  "weather": "Fog, -2–8°C"
+  "headline": "General strike: ATM at risk 08:45–15:00 and from 18:00, trains stopped until 21:00, flights disrupted; EACVI at MiCo",
+  "taxi": "Very high demand all day, worst mid-morning and from 18:00; stations, CityLife and the centre (rally 09:30 at Largo Cairoli).",
+  "linate": "Air strike all day (07:00–10:00 and 18:00–21:00 flights protected): cancellations and rebooking queues; M4 at risk outside guaranteed bands.",
+  "weather": "Fog morning and late evening, -2–5°C"
  },
  {
   "date": "2026-12-05",
   "headline": "Artigiano in Fiera opens at Rho as the Sant'Ambrogio long weekend starts; Shiva at Unipol Dome",
   "taxi": "Rho all day and at late-evening close; Santa Giulia exits ~23:00; CityLife as EACVI ends.",
   "linate": "Long-weekend arrivals, strike-delayed travellers and EACVI delegates leaving; busy all day.",
-  "weather": "Scattered cloud, -2–6°C"
+  "weather": "Morning mist, then mostly sunny, -2–8°C"
  },
  {
   "date": "2026-12-06",
   "headline": "Artigiano in Fiera Sunday crowds plus AC Milan – Parma at 20:45 in the long weekend",
   "taxi": "Rho all day and at close; San Siro exits ~22:45.",
   "linate": "Long-weekend visitors still arriving; moderate.",
-  "weather": "Scattered cloud, -2–5°C"
+  "weather": "Mostly sunny, haze early, -2–8°C"
  },
  {
   "date": "2026-12-07",
   "headline": "Sant'Ambrogio: Prima della Scala at 18:00, Artigiano in Fiera and Il Volo at Assago",
   "taxi": "Centre around La Scala before 18:00 and after ~22:00; Rho at close; Assago exits ~23:00.",
   "linate": "Holiday traffic; long-weekend visitors and opera-night guests.",
-  "weather": "Hazy, -2–3°C"
+  "weather": "Scattered cloud, -2–6°C"
  },
  {
   "date": "2026-12-08",
   "headline": "Immacolata holiday ends the long weekend; Artigiano in Fiera at Rho",
   "taxi": "Rho all day; stations and Linate in the evening as visitors head home.",
   "linate": "Busy departures from afternoon as the long weekend ends.",
-  "weather": "Partly cloudy, -2–2°C"
+  "weather": "Scattered cloud, -2–7°C"
  },
  {
   "date": "2026-12-09",
   "headline": "Artigiano in Fiera continues at Rho on a normal Wednesday after the long weekend",
   "taxi": "Rho at evening close; otherwise normal weekday demand.",
   "linate": "Business travel resumes; moderate.",
-  "weather": ""
+  "weather": "Cloudy, 2–5°C"
  },
  {
   "date": "2026-12-10",
   "headline": "AC Milan – Sunderland (Europa League) at 21:00 and Artigiano in Fiera at Rho",
   "taxi": "Rho at evening close; San Siro arrivals from ~19:30 and exits ~23:00.",
   "linate": "English away fans arriving during the day; moderate.",
+  "weather": ""
+ },
+ {
+  "date": "2026-12-11",
+  "headline": "Anna at Unipol Dome and Lucio Corsi at Assago on the eve of Artigiano in Fiera's last weekend",
+  "taxi": "Rho at close; Santa Giulia and Assago exits ~23:00.",
+  "linate": "Weekend arrivals for the fair's final days; moderate.",
   "weather": ""
  }
 ]
