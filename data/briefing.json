@@ -1,24 +1,17 @@
 [
  {
-  "date": "2026-12-04",
-  "headline": "General strike: ATM at risk 08:45–15:00 and from 18:00, trains stopped until 21:00, flights disrupted; EACVI at MiCo",
-  "taxi": "Very high demand all day, worst mid-morning and from 18:00; stations, CityLife and the centre (rally 09:30 at Largo Cairoli).",
-  "linate": "Air strike all day (07:00–10:00 and 18:00–21:00 flights protected): cancellations and rebooking queues; M4 at risk outside guaranteed bands.",
-  "weather": "Fog morning and late evening, -2–5°C"
- },
- {
   "date": "2026-12-05",
   "headline": "Artigiano in Fiera opens at Rho as the Sant'Ambrogio long weekend starts; Shiva at Unipol Dome",
   "taxi": "Rho all day and at late-evening close; Santa Giulia exits ~23:00; CityLife as EACVI ends.",
-  "linate": "Long-weekend arrivals, strike-delayed travellers and EACVI delegates leaving; busy all day.",
-  "weather": "Morning mist, then mostly sunny, -2–8°C"
+  "linate": "Long-weekend arrivals and EACVI delegates leaving; busy all day.",
+  "weather": "Morning fog, then sunny, -2–8°C"
  },
  {
   "date": "2026-12-06",
   "headline": "Artigiano in Fiera Sunday crowds plus AC Milan – Parma at 20:45 in the long weekend",
   "taxi": "Rho all day and at close; San Siro exits ~22:45.",
   "linate": "Long-weekend visitors still arriving; moderate.",
-  "weather": "Mostly sunny, haze early, -2–8°C"
+  "weather": "Fog early, then sunny, -2–8°C"
  },
  {
   "date": "2026-12-07",
@@ -46,13 +39,20 @@
   "headline": "AC Milan – Sunderland (Europa League) at 21:00 and Artigiano in Fiera at Rho",
   "taxi": "Rho at evening close; San Siro arrivals from ~19:30 and exits ~23:00.",
   "linate": "English away fans arriving during the day; moderate.",
-  "weather": ""
+  "weather": "Unsettled, rain possible"
  },
  {
   "date": "2026-12-11",
   "headline": "Anna at Unipol Dome and Lucio Corsi at Assago on the eve of Artigiano in Fiera's last weekend",
   "taxi": "Rho at close; Santa Giulia and Assago exits ~23:00.",
   "linate": "Weekend arrivals for the fair's final days; moderate.",
+  "weather": ""
+ },
+ {
+  "date": "2026-12-12",
+  "headline": "Artigiano in Fiera's final Saturday, with Anna at Unipol Dome in the evening",
+  "taxi": "Rho all day, heaviest at close; Santa Giulia exits ~23:00.",
+  "linate": "Weekend visitors for the fair; moderate.",
   "weather": ""
  }
 ]
