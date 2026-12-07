@@ -1,24 +1,5 @@
 [
  {
-  "id": "games_week",
-  "start": "2026-11-27",
-  "end": "2026-11-29",
-  "when": "Fri 27 – Sun 29 Nov",
-  "time": "Daytime",
-  "name": "Milan Games Week & Cartoomics",
-  "venue": "Fiera Milano Rho",
-  "zone": "Rho (NW)",
-  "category": "Fair",
-  "crowd": "Large consumer crowd (gaming, comics)",
-  "outside": "Medium",
-  "taxi": 3,
-  "linate": 2,
-  "peak": "Closing time, weekend busiest",
-  "tip": "Young crowd, mostly metro; taxi queues at closing",
-  "status": "Confirmed",
-  "source": "https://blog.italotreno.com/in-viaggio-per-lavoro/fiere-rho-fiera-milano-nellautunno-2026-eventi-non-perdere/"
- },
- {
   "id": "inter_genoa_cup",
   "start": "2026-12-01",
   "end": "2026-12-01",

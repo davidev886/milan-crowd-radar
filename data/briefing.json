@@ -1,14 +1,7 @@
 [
  {
-  "date": "2026-12-06",
-  "headline": "Artigiano in Fiera Sunday crowds plus AC Milan – Parma at 20:45 in the long weekend",
-  "taxi": "Rho all day and at close; San Siro arrivals from ~19:30, exits ~22:45.",
-  "linate": "Long-weekend visitors still arriving; moderate.",
-  "weather": "Fog early, then sunny, -2–6°C"
- },
- {
   "date": "2026-12-07",
-  "headline": "Sant'Ambrogio: Prima della Scala at 18:00, Artigiano in Fiera and Il Volo at Assago",
+  "headline": "Sant'Ambrogio: Prima della Scala at 18:00, Artigiano in Fiera at Rho and Il Volo at Assago",
   "taxi": "Centre around La Scala before 18:00 and after ~22:00; Rho at close; Assago exits ~23:00.",
   "linate": "Holiday traffic; long-weekend visitors and opera-night guests.",
   "weather": "Sunny after early haze, 3–8°C"
@@ -25,21 +18,21 @@
   "headline": "Artigiano in Fiera continues at Rho on a normal Wednesday after the long weekend",
   "taxi": "Rho at evening close; otherwise normal weekday demand.",
   "linate": "Business travel resumes; moderate.",
-  "weather": "Cloudier, light rain possible, 4–9°C"
+  "weather": "Cloud and sunny spells, 4–9°C"
  },
  {
   "date": "2026-12-10",
   "headline": "AC Milan – Sunderland (Europa League) at 21:00 and Artigiano in Fiera at Rho",
   "taxi": "Rho at evening close; San Siro arrivals from ~19:30 and exits ~23:00.",
   "linate": "English away fans arriving during the day; moderate.",
-  "weather": "Haze early, rain possible, 2–8°C"
+  "weather": "Mostly clear, morning haze, 2–8°C"
  },
  {
   "date": "2026-12-11",
   "headline": "Anna at Unipol Dome and Lucio Corsi at Assago on the eve of Artigiano in Fiera's last weekend",
   "taxi": "Rho at close; Santa Giulia and Assago exits ~23:00.",
   "linate": "Weekend arrivals for the fair's final days; moderate.",
-  "weather": "Partly cloudy, morning fog, 2–8°C"
+  "weather": "Mostly fair, fog patches early, 2–8°C"
  },
  {
   "date": "2026-12-12",
@@ -54,5 +47,12 @@
   "taxi": "Rho all day; San Siro exits ~17:00; Santa Giulia exits ~23:00.",
   "linate": "Fair visitors flying home from afternoon; moderate.",
   "weather": "Variable, 0–6°C"
+ },
+ {
+  "date": "2026-12-14",
+  "headline": "Quiet Monday after the fair closes; national taxi strike follows on Tuesday",
+  "taxi": "Normal weekday demand; expect early bookings ahead of Tuesday's 08:00–22:00 taxi strike.",
+  "linate": "Normal weekday traffic.",
+  "weather": ""
  }
 ]
