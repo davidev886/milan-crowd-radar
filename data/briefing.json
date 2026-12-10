@@ -1,17 +1,10 @@
 [
  {
-  "date": "2026-12-09",
-  "headline": "Artigiano in Fiera continues at Rho on a normal Wednesday after the long weekend",
-  "taxi": "Rho at evening close (~22:30); otherwise normal weekday demand.",
-  "linate": "Business travel back to normal; moderate.",
-  "weather": "Mostly cloudy, dry, about 3–8°C"
- },
- {
   "date": "2026-12-10",
   "headline": "AC Milan – Sunderland (Europa League) at 21:00 and Artigiano in Fiera at Rho",
   "taxi": "San Siro arrivals from ~19:30, exits ~23:00; Rho at evening close.",
   "linate": "English away fans arriving during the day; moderate.",
-  "weather": "Stable, mild for the season (trend)"
+  "weather": ""
  },
  {
   "date": "2026-12-11",
@@ -38,7 +31,7 @@
   "date": "2026-12-14",
   "headline": "Quiet Monday after the fair closes; national taxi strike follows on Tuesday",
   "taxi": "Normal weekday demand; book early transfers for Tuesday before 08:00.",
-  "linate": "Normal weekday traffic.",
+  "linate": "Normal weekday traffic; handling strike only affects Rome airports.",
   "weather": ""
  },
  {
@@ -53,6 +46,13 @@
   "headline": "Italo rail strike, with Cremonini at Assago and Irama at Unipol Dome in the evening",
   "taxi": "Centrale and Garibaldi busier as Italo travellers switch trains; Assago and Santa Giulia exits ~23:00.",
   "linate": "Some rail travellers switch to flights to Rome; moderate.",
+  "weather": ""
+ },
+ {
+  "date": "2026-12-17",
+  "headline": "Quieter Thursday; Italo trains may still be disrupted if the strike falls on the 17th",
+  "taxi": "Normal weekday demand; Centrale and Garibaldi busier if Italo strikes today.",
+  "linate": "Normal weekday traffic.",
   "weather": ""
  }
 ]
