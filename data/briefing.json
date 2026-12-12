@@ -1,58 +1,58 @@
 [
- {
-  "date": "2026-12-11",
-  "headline": "Anna at Unipol Dome and Lucio Corsi at Assago, on the eve of Artigiano in Fiera's last weekend",
-  "taxi": "Rho at evening close; Santa Giulia and Assago exits ~23:00.",
-  "linate": "Weekend arrivals for the fair's final days; moderate.",
-  "weather": "Sunny spells, dry, around 9°C, frost at night"
- },
- {
-  "date": "2026-12-12",
-  "headline": "Artigiano in Fiera's final Saturday, with Anna at Unipol Dome in the evening",
-  "taxi": "Rho all day, heaviest at close; Santa Giulia exits ~23:00.",
-  "linate": "Weekend visitors for the fair; moderate.",
-  "weather": "Mostly cloudy, dry, around 8°C"
- },
- {
-  "date": "2026-12-13",
-  "headline": "Artigiano in Fiera's last day, Inter – Torino at 15:00 and Anna at Unipol Dome",
-  "taxi": "Rho all day; San Siro exits ~17:00; Santa Giulia exits ~23:00.",
-  "linate": "Fair visitors flying home from afternoon; moderate.",
-  "weather": "Mostly cloudy, dry, around 8°C"
- },
- {
-  "date": "2026-12-14",
-  "headline": "Quiet Monday after the fair closes; national taxi strike follows on Tuesday",
-  "taxi": "Normal weekday demand; book Tuesday transfers before 08:00 or plan metro.",
-  "linate": "Normal weekday traffic; airport strikes today affect only Rome and Pisa.",
-  "weather": ""
- },
- {
-  "date": "2026-12-15",
-  "headline": "National taxi strike 08:00–22:00, with Cremonini at Assago in the evening",
-  "taxi": "Very few taxis 08:00–22:00; use metro and trains; long queues after 22:00 and at Assago exits ~23:30.",
-  "linate": "No taxis at Linate during the day; take M4 to the centre.",
-  "weather": ""
- },
- {
-  "date": "2026-12-16",
-  "headline": "Italo rail strike all day, with Cremonini at Assago and Irama at Unipol Dome in the evening",
-  "taxi": "Centrale and Garibaldi busier as Italo travellers switch trains; Assago and Santa Giulia exits ~23:00.",
-  "linate": "Some rail travellers switch to flights to Rome; moderate.",
-  "weather": ""
- },
- {
-  "date": "2026-12-17",
-  "headline": "Quiet Thursday; Christmas strike truce begins for local transport and taxis",
-  "taxi": "Normal weekday demand; pre-Christmas shopping traffic in the centre in the evening.",
-  "linate": "Normal weekday traffic.",
-  "weather": ""
- },
- {
-  "date": "2026-12-18",
-  "headline": "Cremonini at Assago, start of the last pre-Christmas weekend",
-  "taxi": "Assago exits ~23:30; centre busy with shoppers in the evening.",
-  "linate": "Pre-Christmas departures start building; moderate.",
-  "weather": ""
- }
+  {
+    "date": "2026-12-12",
+    "headline": "Artigiano in Fiera's final Saturday, with Anna at Unipol Dome in the evening",
+    "taxi": "Rho all day, heaviest at the evening close; Santa Giulia exits ~23:00.",
+    "linate": "Weekend visitors for the fair; moderate.",
+    "weather": "Sunny spells, fog at dawn, cold, around 7°C"
+  },
+  {
+    "date": "2026-12-13",
+    "headline": "Artigiano in Fiera's last day, Inter – Torino at 15:00 and Anna at Unipol Dome",
+    "taxi": "Rho all day; San Siro exits ~17:00; Santa Giulia exits ~23:00.",
+    "linate": "Fair visitors flying home from the afternoon; moderate.",
+    "weather": "Sunny spells, frost and fog in the morning, around 7°C"
+  },
+  {
+    "date": "2026-12-14",
+    "headline": "Quiet Monday after the fair closes",
+    "taxi": "Normal weekday demand.",
+    "linate": "Normal weekday traffic; today's airport strikes affect only Rome.",
+    "weather": "Dry and stable, fog at dawn"
+  },
+  {
+    "date": "2026-12-15",
+    "headline": "Cremonini at Unipol Forum Assago; the national taxi strike was reported revoked on 4 Dec",
+    "taxi": "Normal daytime demand; Assago exits ~23:30.",
+    "linate": "Normal weekday traffic; ENAV strike affects only Bologna.",
+    "weather": "Dry and stable, fog at dawn"
+  },
+  {
+    "date": "2026-12-16",
+    "headline": "Italo rail strike all day, with Cremonini at Assago and Irama at Unipol Dome in the evening",
+    "taxi": "Centrale and Garibaldi busier as Italo travellers switch trains; Assago and Santa Giulia exits ~23:00.",
+    "linate": "Some rail travellers switch to flights to Rome; moderate.",
+    "weather": ""
+  },
+  {
+    "date": "2026-12-17",
+    "headline": "Quiet Thursday; Christmas strike truce begins",
+    "taxi": "Normal weekday demand; pre-Christmas shopping traffic in the centre in the evening.",
+    "linate": "Normal weekday traffic.",
+    "weather": ""
+  },
+  {
+    "date": "2026-12-18",
+    "headline": "Cremonini at Assago, start of the last pre-Christmas weekend",
+    "taxi": "Assago exits ~23:30; centre busy with shoppers in the evening.",
+    "linate": "Pre-Christmas departures start building; moderate.",
+    "weather": ""
+  },
+  {
+    "date": "2026-12-19",
+    "headline": "Milan – Como at San Siro at 18:00 and Cremonini at Assago",
+    "taxi": "San Siro exits ~20:00; Assago exits ~23:30; centre busy with shoppers.",
+    "linate": "Pre-Christmas departures building; moderate.",
+    "weather": ""
+  }
 ]
