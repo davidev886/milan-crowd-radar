@@ -1,24 +1,5 @@
 [
   {
-    "id": "eacvi",
-    "start": "2026-12-03",
-    "end": "2026-12-05",
-    "when": "Thu 3 – Sat 5 Dec",
-    "time": "Daytime",
-    "name": "EACVI – European cardiovascular imaging congress",
-    "venue": "Allianz MiCo",
-    "zone": "CityLife (W)",
-    "category": "Congress",
-    "crowd": "International cardiologists",
-    "outside": "High",
-    "taxi": 3,
-    "linate": 4,
-    "peak": "Arrivals Wed 2 evening / Thu morning",
-    "tip": "European delegates: Linate and Malpensa runs to CityLife",
-    "status": "Confirmed",
-    "source": "https://www.micomilano.it/en/events"
-  },
-  {
     "id": "artigiano",
     "start": "2026-12-05",
     "end": "2026-12-13",
@@ -55,25 +36,6 @@
     "tip": "Hotels full; airport runs peak at both ends of the weekend",
     "status": "Fixed holiday",
     "source": "https://pixidia.com/?p=81372"
-  },
-  {
-    "id": "shiva",
-    "start": "2026-12-05",
-    "end": "2026-12-05",
-    "when": "Sat 5 Dec",
-    "time": "Evening",
-    "name": "Shiva",
-    "venue": "Unipol Dome Santa Giulia",
-    "zone": "Santa Giulia (SE)",
-    "category": "Concert",
-    "crowd": "Up to 16,000",
-    "outside": "Low",
-    "taxi": 3,
-    "linate": 1,
-    "peak": "Exit ~23:00",
-    "tip": "Opening night of Artigiano in Fiera and the long weekend",
-    "status": "Confirmed",
-    "source": "https://www.songkick.com/concerts/43235368-shiva-at-unipol-dome"
   },
   {
     "id": "milan_parma",
@@ -244,7 +206,7 @@
     "peak": "17:00 – 18:30",
     "tip": "Last day of Artigiano in Fiera: west side busy all afternoon",
     "status": "Confirmed",
-    "source": "https://www.inter.it/en/news/inter-schedule-tickets-matches-november-december-san-siro"
+    "source": "https://www.inter.it/it/notizie/inter-torino-dove-vederla-tv-serie-a-2026-27"
   },
   {
     "id": "cremonini_20261215",

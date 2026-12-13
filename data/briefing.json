@@ -1,58 +1,58 @@
 [
   {
-    "date": "2026-12-12",
-    "headline": "Artigiano in Fiera's final Saturday, with Anna at Unipol Dome in the evening",
-    "taxi": "Rho all day, heaviest at the evening close; Santa Giulia exits ~23:00.",
-    "linate": "Weekend visitors for the fair; moderate.",
-    "weather": "Sunny spells, fog at dawn, cold, around 7°C"
-  },
-  {
     "date": "2026-12-13",
-    "headline": "Artigiano in Fiera's last day, Inter – Torino at 15:00 and Anna at Unipol Dome",
-    "taxi": "Rho all day; San Siro exits ~17:00; Santa Giulia exits ~23:00.",
+    "headline": "Artigiano in Fiera's last day, Inter – Torino at 15:00 and Anna's third night at Unipol Dome",
+    "taxi": "Rho all day, peak at the fair's close; San Siro exits ~17:00; Santa Giulia exits ~23:00.",
     "linate": "Fair visitors flying home from the afternoon; moderate.",
-    "weather": "Sunny spells, frost and fog in the morning, around 7°C"
+    "weather": "Fog at dawn then hazy sun, -4 to 7°C"
   },
   {
     "date": "2026-12-14",
     "headline": "Quiet Monday after the fair closes",
     "taxi": "Normal weekday demand.",
-    "linate": "Normal weekday traffic; today's airport strikes affect only Rome.",
-    "weather": "Dry and stable, fog at dawn"
+    "linate": "Normal weekday traffic; today's airport strike hits only Fiumicino and Ciampino.",
+    "weather": "Mostly sunny, fog possible early, up to 9–12°C"
   },
   {
     "date": "2026-12-15",
     "headline": "Cremonini at Unipol Forum Assago; the national taxi strike was reported revoked on 4 Dec",
     "taxi": "Normal daytime demand; Assago exits ~23:30.",
     "linate": "Normal weekday traffic; ENAV strike affects only Bologna.",
-    "weather": "Dry and stable, fog at dawn"
+    "weather": "Sun and some cloud, morning haze, up to 8–12°C"
   },
   {
     "date": "2026-12-16",
     "headline": "Italo rail strike all day, with Cremonini at Assago and Irama at Unipol Dome in the evening",
     "taxi": "Centrale and Garibaldi busier as Italo travellers switch trains; Assago and Santa Giulia exits ~23:00.",
     "linate": "Some rail travellers switch to flights to Rome; moderate.",
-    "weather": ""
+    "weather": "Cloud increasing, dry, up to 6–9°C"
   },
   {
     "date": "2026-12-17",
-    "headline": "Quiet Thursday; Christmas strike truce begins",
-    "taxi": "Normal weekday demand; pre-Christmas shopping traffic in the centre in the evening.",
+    "headline": "Quiet Thursday, grey with a chance of light rain",
+    "taxi": "Normal weekday demand, a little higher if it drizzles; pre-Christmas shopping in the centre in the evening.",
     "linate": "Normal weekday traffic.",
-    "weather": ""
+    "weather": "Overcast, light rain possible, around 7°C"
   },
   {
     "date": "2026-12-18",
-    "headline": "Cremonini at Assago, start of the last pre-Christmas weekend",
-    "taxi": "Assago exits ~23:30; centre busy with shoppers in the evening.",
-    "linate": "Pre-Christmas departures start building; moderate.",
-    "weather": ""
+    "headline": "Cremonini at Assago and drizzle, start of the last pre-Christmas weekend",
+    "taxi": "Rain lifts demand all day; Assago exits ~23:30; centre busy with shoppers in the evening.",
+    "linate": "Pre-Christmas departures start building; air strikes now barred until 7 Jan.",
+    "weather": "Drizzle likely, around 6–7°C"
   },
   {
     "date": "2026-12-19",
-    "headline": "Milan – Como at San Siro at 18:00 and Cremonini at Assago",
-    "taxi": "San Siro exits ~20:00; Assago exits ~23:30; centre busy with shoppers.",
+    "headline": "Milan – Como at San Siro at 18:00 and Cremonini at Assago, likely in the rain",
+    "taxi": "San Siro exits ~20:00; Assago exits ~23:30; centre busy with shoppers; rain adds demand.",
     "linate": "Pre-Christmas departures building; moderate.",
-    "weather": ""
+    "weather": "Rain likely, 6–14°C (forecasts differ)"
+  },
+  {
+    "date": "2026-12-20",
+    "headline": "Quiet last Sunday before Christmas",
+    "taxi": "Centre busy with Christmas shoppers in the afternoon.",
+    "linate": "Holiday departures building; moderate.",
+    "weather": "Sun and cloud, early haze, up to ~11°C"
   }
 ]
