@@ -38,25 +38,6 @@
     "source": "https://pixidia.com/?p=81372"
   },
   {
-    "id": "milan_parma",
-    "start": "2026-12-06",
-    "end": "2026-12-06",
-    "when": "Sun 6 Dec",
-    "time": "20:45",
-    "name": "AC Milan – Parma (Serie A)",
-    "venue": "San Siro",
-    "zone": "San Siro (W)",
-    "category": "Football",
-    "crowd": "~60,000",
-    "outside": "Medium",
-    "taxi": 3,
-    "linate": 1,
-    "peak": "22:45 – 00:00",
-    "tip": "",
-    "status": "Confirmed",
-    "source": "https://www.acmilan.com/it/news/articles/serie-a/2026-09-25/serie-a-2026-27-date-e-orari-dalla-12a-alla-19a-giornata"
-  },
-  {
     "id": "il_volo",
     "start": "2026-12-07",
     "end": "2026-12-07",
@@ -555,7 +536,7 @@
     "start": "2027-01-03",
     "end": "2027-01-03",
     "when": "Sun 3 Jan",
-    "time": "11:30",
+    "time": "12:30",
     "name": "Inter – Sassuolo (Serie A)",
     "venue": "San Siro",
     "zone": "San Siro (W)",
@@ -567,7 +548,7 @@
     "peak": "Arrivals 10:30–12:30, exits 14:30–15:30",
     "tip": "Allow extra time around San Siro; M5 gets crowded after the match.",
     "status": "Confirmed",
-    "source": "https://www.inter.it/it/tickets"
+    "source": "https://www.inter.it/it/notizie/serie-a-2026-27-calendario-anticipi-posticipi-girone-andata"
   },
   {
     "id": "pezzali_20270103",
