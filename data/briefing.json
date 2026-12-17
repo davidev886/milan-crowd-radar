@@ -1,17 +1,10 @@
 [
   {
-    "date": "2026-12-16",
-    "headline": "Italo rail strike all day, with Cremonini at Assago and Irama at Unipol Dome in the evening",
-    "taxi": "Centrale and Garibaldi busier as Italo travellers switch trains; Assago exits around 23:00, Santa Giulia around 23:30.",
-    "linate": "Some rail travellers may switch to flights; fog could delay flights.",
-    "weather": "Fog, locally thick, then cloudy, 1–8°C"
-  },
-  {
     "date": "2026-12-17",
     "headline": "Rainy Thursday before Christmas, with no big event",
-    "taxi": "Rain lifts demand; centre busy with shoppers in the evening.",
+    "taxi": "Showers lift demand, more so once steadier rain arrives in the evening; centre busy with shoppers.",
     "linate": "Normal weekday traffic.",
-    "weather": "Rain, 5–7°C"
+    "weather": "Light rain at times, steadier in the evening, 5–7°C"
   },
   {
     "date": "2026-12-18",
@@ -39,20 +32,27 @@
     "headline": "Cremonini's last night at Unipol Forum Assago",
     "taxi": "Assago exits around 23:00–23:30; centre busy with shoppers in the evening.",
     "linate": "Christmas departures building; busier than usual for a Monday.",
-    "weather": "Light rain possible, 3–8°C"
+    "weather": "Light rain possible, 2–9°C"
   },
   {
     "date": "2026-12-22",
     "headline": "Inter – Lazio (Supercoppa) at San Siro and Max Pezzali at Unipol Dome, both at 21:00",
     "taxi": "San Siro exits around 23:00, later if it goes beyond 90 minutes; Santa Giulia exits around 23:30.",
     "linate": "Christmas departures busy, plus some Lazio fans from Rome; fog possible.",
-    "weather": "Fog possible, dry, 1–7°C"
+    "weather": "Fog possible, 1–7°C"
   },
   {
     "date": "2026-12-23",
     "headline": "Christmas getaway day, with Max Pezzali at Unipol Dome at 21:00",
     "taxi": "Station and airport runs all day; centre busy with last-minute shoppers; Santa Giulia exits around 23:30.",
     "linate": "Christmas departures at their busiest; allow extra time.",
+    "weather": ""
+  },
+  {
+    "date": "2026-12-24",
+    "headline": "Christmas Eve getaway, with last departures and last-minute shopping",
+    "taxi": "Station and airport runs in the morning and early afternoon; fewer taxis likely in the evening, so book ahead.",
+    "linate": "Busy until mid-afternoon, then quieter.",
     "weather": ""
   }
 ]

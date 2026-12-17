@@ -451,9 +451,9 @@
     "taxi": 4,
     "linate": 3,
     "peak": "Exits after midnight",
-    "tip": "Free entry, limited numbers through gates. Expect road closures in the centre and very high demand after midnight; book ahead. Line-up still to be announced.",
-    "status": "Announced",
-    "source": "https://www.milanopocket.it/eventi-milano/capodanno-2027-in-piazza-duomo-a-milano-torna-dopo-7-anni-il-grande-concerto-gratuito/"
+    "tip": "Free, but booking is mandatory and places are limited. Rkomi, Rose Villain, Paola & Chiara and Fresh Mula on stage. Expect road closures in the centre and very high demand after midnight.",
+    "status": "Confirmed",
+    "source": "https://www.mentelocale.it/milano/150697-capodanno-2027-in-piazza-duomo-a-milano-con-freshmula-paola-e-chiara-rkomi-e-rose-villain-come-prenotare.htm"
   },
   {
     "id": "capodanno_ponte",
@@ -642,8 +642,8 @@
     "linate": 5,
     "peak": "All day; flights 07:00–10:00 and 18:00–21:00 protected",
     "tip": "Check your flight the day before; expect cancellations and rebooking queues at Linate.",
-    "status": "Announced; still listed on 15 Dec",
-    "source": "https://www.milanocomune.it/scioperi-milano/"
+    "status": "In MIT strike register; may be revoked",
+    "source": "https://fermitutti.com/scioperi/gennaio-2027/"
   },
   {
     "id": "milan_torino",
