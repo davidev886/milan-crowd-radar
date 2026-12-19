@@ -19,44 +19,6 @@
     "source": "https://www.trentinosviluppo.it/trentinosviluppo/documenti-files/allegati-bandi/artigiano-in-fiera-2026/bando-partecipazione-artigiano-in-fiera.pdf"
   },
   {
-    "id": "anna_20261211",
-    "start": "2026-12-11",
-    "end": "2026-12-11",
-    "when": "Fri 11 Dec",
-    "time": "Evening",
-    "name": "Anna",
-    "venue": "Unipol Dome Santa Giulia",
-    "zone": "Santa Giulia (SE)",
-    "category": "Concert",
-    "crowd": "Up to 16,000 per night",
-    "outside": "Medium",
-    "taxi": 3,
-    "linate": 1,
-    "peak": "Exit ~23:00",
-    "tip": "Overlaps Artigiano in Fiera's final weekend",
-    "status": "Confirmed",
-    "source": "https://www.italiaoggi.it/marketing-e-media/marketing/unipol-dome-santa-giulia-punta-a-200-eventi-in-calendario-non-solo-musica-g8wayn36"
-  },
-  {
-    "id": "lucio_corsi",
-    "start": "2026-12-11",
-    "end": "2026-12-11",
-    "when": "Fri 11 Dec",
-    "time": "21:00",
-    "name": "Lucio Corsi",
-    "venue": "Unipol Forum, Assago",
-    "zone": "Assago (SW)",
-    "category": "Concert",
-    "crowd": "Arena show (about 12k)",
-    "outside": "Medium",
-    "taxi": 3,
-    "linate": 1,
-    "peak": "Exits around 23:00",
-    "tip": "Book a ride home from Assago before the encore; M2 Assago Forum gets crowded.",
-    "status": "Confirmed",
-    "source": "https://www.mentelocale.it/milano/131582-lucio-corsi-assago-concerto-palasport-2026.htm"
-  },
-  {
     "id": "anna_20261212",
     "start": "2026-12-12",
     "end": "2026-12-12",
@@ -738,7 +700,7 @@
     "peak": "Exits ~23:00",
     "tip": "English fans fly in that day and leave the next morning; Linate busy both days.",
     "status": "Confirmed",
-    "source": "https://www.teodoricoapartments.it/partite-san-siro-2026-2027-calendario/"
+    "source": "https://www.inter.it/en/news/serie-a-2026-27-calendar-dates-times-20-21-matchday"
   },
   {
     "id": "rail_strike_20270119",
@@ -760,23 +722,23 @@
     "source": "https://www.milanocomune.it/scioperi-milano/"
   },
   {
-    "venue": "Fiera Milano Rho",
-    "zone": "Rho (NW)",
-    "category": "Fair",
-    "status": "Announced",
-    "source": "https://www.tradefairdates.com/Fiera+Milano-ZS84.html",
     "id": "milano_home_2027",
     "start": "2027-01-21",
     "end": "2027-01-24",
     "when": "Thu 21 – Sun 24 Jan",
     "time": "Daytime",
     "name": "Milano Home (home goods fair)",
+    "venue": "Fiera Milano Rho",
+    "zone": "Rho (NW)",
+    "category": "Fair",
     "crowd": "Tens of thousands of trade visitors",
     "outside": "High",
     "taxi": 3,
     "linate": 4,
     "peak": "Rho at morning arrival and evening close",
-    "tip": "Book Rho pick-ups ahead; Linate busy Wed evening and Sun afternoon."
+    "tip": "Book Rho pick-ups ahead; Linate busy Wed evening and Sun afternoon.",
+    "status": "Announced",
+    "source": "https://www.tradefairdates.com/Fiera+Milano-ZS84.html"
   },
   {
     "id": "inter_venezia",
@@ -931,23 +893,23 @@
     "source": "https://scioperiitalia.it/calendario/2027-02"
   },
   {
-    "venue": "Fiera Milano Rho",
-    "zone": "Rho (NW)",
-    "category": "Fair",
-    "status": "Announced",
-    "source": "https://www.tradefairdates.com/Fiera+Milano-ZS84.html",
     "id": "milano_unica_2027",
     "start": "2027-02-02",
     "end": "2027-02-04",
     "when": "Tue 2 – Thu 4 Feb",
     "time": "Daytime",
     "name": "Milano Unica (fashion fabrics fair)",
+    "venue": "Fiera Milano Rho",
+    "zone": "Rho (NW)",
+    "category": "Fair",
     "crowd": "Thousands of international buyers",
     "outside": "High",
     "taxi": 3,
     "linate": 4,
     "peak": "Rho at morning arrival and evening close",
-    "tip": "International buyers: expect Linate taxi queues on Mon evening and Thu afternoon."
+    "tip": "International buyers: expect Linate taxi queues on Mon evening and Thu afternoon.",
+    "status": "Announced",
+    "source": "https://www.tradefairdates.com/Fiera+Milano-ZS84.html"
   },
   {
     "id": "sfera_20270205",

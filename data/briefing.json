@@ -1,58 +1,58 @@
 [
   {
-    "date": "2026-12-18",
-    "headline": "Cremonini at Assago on a rainy Friday, as the pre-Christmas weekend starts",
-    "taxi": "Rain lifts demand all day, heaviest until late afternoon; Assago exits around 23:00–23:30; centre busy with shoppers in the evening.",
-    "linate": "Pre-Christmas departures start building this evening.",
-    "weather": "Rain all day, lighter in the evening, 6–8°C"
-  },
-  {
     "date": "2026-12-19",
     "headline": "Milan – Como at San Siro at 18:00 and Cremonini at Assago at 21:00, in the rain",
-    "taxi": "San Siro exits around 20:00; Assago exits around 23:00–23:30; centre busy with shoppers; rain adds demand.",
+    "taxi": "San Siro exits around 20:00; Assago exits around 23:00–23:30, when the rain is heaviest; centre busy with Christmas shoppers.",
     "linate": "Pre-Christmas departures building; moderate.",
-    "weather": "Light rain, heavier towards evening, 6–9°C"
+    "weather": "Rain, heavier in the evening, 6–8°C"
   },
   {
     "date": "2026-12-20",
-    "headline": "Last Sunday before Christmas, with shoppers in the centre and more rain",
-    "taxi": "Centre busy with Christmas shoppers in the afternoon; rain adds demand.",
-    "linate": "Holiday departures building; moderate.",
-    "weather": "Rain at times, windy, may ease in the afternoon, 6–9°C"
+    "headline": "Last Sunday before Christmas, with shoppers in the centre and rain in the evening",
+    "taxi": "Centre busy with shoppers in the afternoon; demand rises again when the rain returns in the evening.",
+    "linate": "Holiday departures building; check early flights because of morning fog.",
+    "weather": "Morning fog patches, cloudy, rain in the evening, 7–10°C"
   },
   {
     "date": "2026-12-21",
     "headline": "Cremonini's last night at Unipol Forum Assago",
     "taxi": "Assago exits around 23:00–23:30; centre busy with shoppers in the evening.",
     "linate": "Christmas departures building; busier than usual for a Monday.",
-    "weather": "Hazy, light rain possible, 4–10°C"
+    "weather": "Scattered clouds, some rain possible, 6–10°C"
   },
   {
     "date": "2026-12-22",
     "headline": "Inter – Lazio (Supercoppa) at San Siro and Max Pezzali at Unipol Dome, both at 21:00",
     "taxi": "San Siro exits around 23:00, up to 23:45 with extra time and penalties; Santa Giulia exits around 23:30.",
     "linate": "Christmas departures busy, plus some Lazio fans from Rome.",
-    "weather": "Partly cloudy, 1–8°C"
+    "weather": "Light rain possible, 0–8°C"
   },
   {
     "date": "2026-12-23",
     "headline": "Christmas getaway day, with Max Pezzali at Unipol Dome at 21:00",
     "taxi": "Station and airport runs all day; centre busy with last-minute shoppers; Santa Giulia exits around 23:30.",
     "linate": "Christmas departures at their busiest; allow extra time.",
-    "weather": "Probably dry, small chance of rain, 2–10°C"
+    "weather": "Scattered clouds, 2–10°C"
   },
   {
     "date": "2026-12-24",
     "headline": "Christmas Eve getaway, with last departures and last-minute shopping",
     "taxi": "Station and airport runs in the morning and early afternoon; fewer taxis likely in the evening, so book ahead.",
     "linate": "Busy until mid-afternoon, then quieter.",
-    "weather": "2–8°C"
+    "weather": "Scattered clouds, 0–9°C"
   },
   {
     "date": "2026-12-25",
     "headline": "Christmas Day: quiet city, with few taxis around",
     "taxi": "Lunchtime and early-evening family trips; book ahead.",
     "linate": "Quieter than the days before.",
+    "weather": ""
+  },
+  {
+    "date": "2026-12-26",
+    "headline": "Public holiday (Santo Stefano), with Max Pezzali at Unipol Dome at 21:00",
+    "taxi": "Santa Giulia exits around 23:30; fewer taxis likely on the holiday, so book ahead.",
+    "linate": "Holiday travel steady; the bigger return wave is on Sunday.",
     "weather": ""
   }
 ]
