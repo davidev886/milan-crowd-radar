@@ -19,25 +19,6 @@
     "source": "https://www.trentinosviluppo.it/trentinosviluppo/documenti-files/allegati-bandi/artigiano-in-fiera-2026/bando-partecipazione-artigiano-in-fiera.pdf"
   },
   {
-    "id": "anna_20261212",
-    "start": "2026-12-12",
-    "end": "2026-12-12",
-    "when": "Sat 12 Dec",
-    "time": "Evening",
-    "name": "Anna",
-    "venue": "Unipol Dome Santa Giulia",
-    "zone": "Santa Giulia (SE)",
-    "category": "Concert",
-    "crowd": "Up to 16,000 per night",
-    "outside": "Medium",
-    "taxi": 3,
-    "linate": 1,
-    "peak": "Exit ~23:00",
-    "tip": "Overlaps Artigiano in Fiera's final weekend",
-    "status": "Confirmed",
-    "source": "https://www.italiaoggi.it/marketing-e-media/marketing/unipol-dome-santa-giulia-punta-a-200-eventi-in-calendario-non-solo-musica-g8wayn36"
-  },
-  {
     "id": "anna_20261213",
     "start": "2026-12-13",
     "end": "2026-12-13",
@@ -378,6 +359,25 @@
     "tip": "Fans travel in from all over Italy over the holidays; pickups near Rogoredo",
     "status": "Confirmed",
     "source": "https://www.mentelocale.it/milano/131567-max-pezzali-concerto-unipol-dome-milano-max-forever-stessa-storia-stesso-posto-stesso-bar.htm"
+  },
+  {
+    "id": "big_bang_20261231",
+    "start": "2026-12-31",
+    "end": "2026-12-31",
+    "when": "Thu 31 Dec",
+    "time": "From 22:30",
+    "name": "BIG&BANG New Year's Eve party",
+    "venue": "Unipol Dome Santa Giulia",
+    "zone": "Santa Giulia (SE)",
+    "category": "Concert",
+    "crowd": "Arena party; crowd size not published",
+    "outside": "Medium",
+    "taxi": 3,
+    "linate": 1,
+    "peak": "After midnight; end time not published",
+    "tip": "Same night as the Piazza Duomo concert, so taxis will be very scarce after midnight; arrange the ride home early.",
+    "status": "Announced",
+    "source": "https://www.eventiatmilano.it/2026/12/capodanno-2027-eventi-concerti-appuntamenti/"
   },
   {
     "id": "capodanno_duomo",
@@ -764,7 +764,7 @@
     "start": "2027-01-24",
     "end": "2027-01-24",
     "when": "Sun 24 Jan",
-    "time": "Evening",
+    "time": "21:00",
     "name": "Nothing But Thieves",
     "venue": "Unipol Forum",
     "zone": "Assago (SW)",
@@ -776,7 +776,7 @@
     "peak": "Exit ~23:00",
     "tip": "",
     "status": "Announced",
-    "source": "https://www.milanofree.it/milano/eventi/concerti-a-milano-2027-calendario-date-e-biglietti-dei-live.html"
+    "source": "https://www.canzoni.it/concerti/italia/milano/assago/"
   },
   {
     "id": "bfmv_20270125",
@@ -859,7 +859,7 @@
     "start": "2027-01-31",
     "end": "2027-01-31",
     "when": "Sun 31 Jan",
-    "time": "Evening",
+    "time": "21:00",
     "name": "Tedua",
     "venue": "Unipol Forum",
     "zone": "Assago (SW)",
@@ -871,7 +871,7 @@
     "peak": "Exit ~23:30",
     "tip": "Book a ride home before the encore.",
     "status": "Announced",
-    "source": "https://www.milanofree.it/milano/eventi/concerti-a-milano-2027-calendario-date-e-biglietti-dei-live.html"
+    "source": "https://www.canzoni.it/concerti/italia/milano/assago/"
   },
   {
     "id": "usb_strike_20270201",
@@ -931,25 +931,6 @@
     "source": "https://www.milanofree.it/milano/eventi/concerti-a-milano-2027-calendario-date-e-biglietti-dei-live.html"
   },
   {
-    "id": "mido_2027",
-    "start": "2027-02-06",
-    "end": "2027-02-08",
-    "when": "Sat 6 – Mon 8 Feb",
-    "time": "Daytime",
-    "name": "MIDO (eyewear fair)",
-    "venue": "Fiera Milano Rho",
-    "zone": "Rho (NW)",
-    "category": "Fair",
-    "crowd": "Tens of thousands of trade visitors",
-    "outside": "High",
-    "taxi": 3,
-    "linate": 4,
-    "peak": "Rho at morning arrival and evening close",
-    "tip": "International visitors: Linate busy Fri evening and Mon afternoon.",
-    "status": "Announced",
-    "source": "https://www.hotelgardeniafiera.com/en/post/fiera-milano-rho-calendar-2026-2027"
-  },
-  {
     "id": "sfera_20270206",
     "start": "2027-02-06",
     "end": "2027-02-06",
@@ -967,6 +948,25 @@
     "tip": "Book a ride home before the encore.",
     "status": "Announced",
     "source": "https://www.milanofree.it/milano/eventi/concerti-a-milano-2027-calendario-date-e-biglietti-dei-live.html"
+  },
+  {
+    "id": "mido_2027",
+    "start": "2027-02-06",
+    "end": "2027-02-08",
+    "when": "Sat 6 – Mon 8 Feb",
+    "time": "Daytime",
+    "name": "MIDO (eyewear fair)",
+    "venue": "Fiera Milano Rho",
+    "zone": "Rho (NW)",
+    "category": "Fair",
+    "crowd": "Tens of thousands of trade visitors",
+    "outside": "High",
+    "taxi": 3,
+    "linate": 4,
+    "peak": "Rho at morning arrival and evening close",
+    "tip": "International visitors: Linate busy Fri evening and Mon afternoon.",
+    "status": "Announced",
+    "source": "https://www.hotelgardeniafiera.com/en/post/fiera-milano-rho-calendar-2026-2027"
   },
   {
     "id": "inter_cagliari",
