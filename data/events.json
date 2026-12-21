@@ -1,62 +1,5 @@
 [
   {
-    "id": "artigiano",
-    "start": "2026-12-05",
-    "end": "2026-12-13",
-    "when": "Sat 5 – Sun 13 Dec",
-    "time": "Daytime to late evening",
-    "name": "Artigiano in Fiera (crafts & food fair)",
-    "venue": "Fiera Milano Rho",
-    "zone": "Rho (NW)",
-    "category": "Fair",
-    "crowd": "~1 million visitors over 9 days",
-    "outside": "High",
-    "taxi": 5,
-    "linate": 3,
-    "peak": "Evenings and both weekends",
-    "tip": "Biggest crowd of the year at Rho; visitors from all over Italy",
-    "status": "Confirmed",
-    "source": "https://www.trentinosviluppo.it/trentinosviluppo/documenti-files/allegati-bandi/artigiano-in-fiera-2026/bando-partecipazione-artigiano-in-fiera.pdf"
-  },
-  {
-    "id": "anna_20261213",
-    "start": "2026-12-13",
-    "end": "2026-12-13",
-    "when": "Sun 13 Dec",
-    "time": "Evening",
-    "name": "Anna",
-    "venue": "Unipol Dome Santa Giulia",
-    "zone": "Santa Giulia (SE)",
-    "category": "Concert",
-    "crowd": "Up to 16,000 per night",
-    "outside": "Medium",
-    "taxi": 3,
-    "linate": 1,
-    "peak": "Exit ~23:00",
-    "tip": "Overlaps Artigiano in Fiera's final weekend",
-    "status": "Confirmed",
-    "source": "https://www.italiaoggi.it/marketing-e-media/marketing/unipol-dome-santa-giulia-punta-a-200-eventi-in-calendario-non-solo-musica-g8wayn36"
-  },
-  {
-    "id": "inter_torino",
-    "start": "2026-12-13",
-    "end": "2026-12-13",
-    "when": "Sun 13 Dec",
-    "time": "15:00",
-    "name": "Inter – Torino (Serie A)",
-    "venue": "San Siro",
-    "zone": "San Siro (W)",
-    "category": "Football",
-    "crowd": "~70,000",
-    "outside": "Medium",
-    "taxi": 4,
-    "linate": 1,
-    "peak": "17:00 – 18:30",
-    "tip": "Last day of Artigiano in Fiera: west side busy all afternoon",
-    "status": "Confirmed",
-    "source": "https://www.inter.it/it/notizie/inter-torino-dove-vederla-tv-serie-a-2026-27"
-  },
-  {
     "id": "cremonini_20261215",
     "start": "2026-12-15",
     "end": "2026-12-15",
@@ -643,7 +586,7 @@
     "peak": "All day; flights 07:00–10:00 and 18:00–21:00 protected",
     "tip": "Linate's own control tower staff are also called out. Check your flight the day before; expect cancellations and rebooking queues.",
     "status": "In MIT strike register; may be revoked",
-    "source": "https://scioperiitalia.it/calendario/2027-01"
+    "source": "https://scioperiitalia.it/aeroporto-linate"
   },
   {
     "id": "fashion_week_men_2027",
@@ -717,9 +660,9 @@
     "taxi": 2,
     "linate": 2,
     "peak": "Wed 20 Jan, if ATM or Trenord join",
-    "tip": "ATM and Trenord have not said whether they will join; check nearer the time.",
+    "tip": "One source gives 21–22 Jan instead. ATM and Trenord have not said whether they will join; check nearer the time.",
     "status": "Announced; may be revoked",
-    "source": "https://www.milanocomune.it/scioperi-milano/"
+    "source": "https://www.sicurauto.it/news/traffico-e-viabilita/sciopero-trasporti-gennaio-2027-gli-stop-di-bus-treni-e-aerei/"
   },
   {
     "id": "milano_home_2027",
@@ -836,6 +779,25 @@
     "source": "https://www.milanofree.it/milano/eventi/concerti-a-milano-2027-calendario-date-e-biglietti-dei-live.html"
   },
   {
+    "id": "zanzara_20270130",
+    "start": "2027-01-30",
+    "end": "2027-01-30",
+    "when": "Sat 30 Jan",
+    "time": "21:00",
+    "name": "La Zanzara Show",
+    "venue": "Unipol Forum",
+    "zone": "Assago (SW)",
+    "category": "Concert",
+    "crowd": "Arena show; crowd size not published",
+    "outside": "Medium",
+    "taxi": 2,
+    "linate": 1,
+    "peak": "Exits ~23:30",
+    "tip": "Book a ride home before the end.",
+    "status": "Announced",
+    "source": "https://www.cosafareamilano.it/events/la-zanzara-show-milano-unipol-forum/"
+  },
+  {
     "id": "milan_juventus",
     "start": "2027-01-31",
     "end": "2027-01-31",
@@ -912,6 +874,25 @@
     "source": "https://www.tradefairdates.com/Fiera+Milano-ZS84.html"
   },
   {
+    "id": "inter_bologna_coppa",
+    "start": "2027-02-03",
+    "end": "2027-02-03",
+    "when": "Wed 3 Feb",
+    "time": "Time TBC",
+    "name": "Inter – Bologna (Coppa Italia)",
+    "venue": "San Siro",
+    "zone": "San Siro (W)",
+    "category": "Football",
+    "crowd": "~40–60,000 (estimate)",
+    "outside": "Low",
+    "taxi": 3,
+    "linate": 1,
+    "peak": "About 2 hours after kick-off, later if extra time",
+    "tip": "Provisional date; Inter list it as not yet confirmed.",
+    "status": "Date and time TBC",
+    "source": "https://www.inter.it/it/matches"
+  },
+  {
     "id": "sfera_20270205",
     "start": "2027-02-05",
     "end": "2027-02-05",
@@ -929,6 +910,25 @@
     "tip": "Book a ride home before the encore.",
     "status": "Announced",
     "source": "https://www.milanofree.it/milano/eventi/concerti-a-milano-2027-calendario-date-e-biglietti-dei-live.html"
+  },
+  {
+    "id": "deejay_time_20270206",
+    "start": "2027-02-06",
+    "end": "2027-02-06",
+    "when": "Sat 6 Feb",
+    "time": "21:00",
+    "name": "Deejay Time – One Last Dance",
+    "venue": "Unipol Forum",
+    "zone": "Assago (SW)",
+    "category": "Concert",
+    "crowd": "Arena crowd, ~10–12,000 (estimate)",
+    "outside": "Medium",
+    "taxi": 3,
+    "linate": 1,
+    "peak": "Exits around midnight",
+    "tip": "Book a ride home before the end; Sfera Ebbasta plays at Unipol Dome the same night.",
+    "status": "Announced",
+    "source": "https://www.cosafareamilano.it/events/deejay-time/"
   },
   {
     "id": "sfera_20270206",
@@ -1043,5 +1043,24 @@
     "tip": "Provisional date; the match may be played on Sat 13 Feb.",
     "status": "Date and time TBC",
     "source": "https://www.teodoricoapartments.it/partite-san-siro-2026-2027-calendario/"
+  },
+  {
+    "id": "eapci_2027",
+    "start": "2027-02-18",
+    "end": "2027-02-20",
+    "when": "Thu 18 – Sat 20 Feb",
+    "time": "Daytime",
+    "name": "EAPCI Summit (heart doctors congress)",
+    "venue": "Allianz MiCo",
+    "zone": "CityLife (W)",
+    "category": "Congress",
+    "crowd": "European delegates; numbers not published",
+    "outside": "High",
+    "taxi": 3,
+    "linate": 4,
+    "peak": "MiCo at morning arrival and evening close",
+    "tip": "Delegates fly in on Wed evening and leave on Sat afternoon; expect Linate taxi queues.",
+    "status": "Confirmed",
+    "source": "https://www.micomilano.it/it/eventi"
   }
 ]
