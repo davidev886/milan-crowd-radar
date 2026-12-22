@@ -1,17 +1,10 @@
 [
   {
-    "date": "2026-12-21",
-    "headline": "Cremonini's last night at Unipol Forum Assago, as Christmas departures build",
-    "taxi": "Assago exits around 23:00–23:30; centre busy with shoppers in the evening.",
-    "linate": "Christmas departures building; busier than usual for a Monday.",
-    "weather": "Variable cloud, 5–10°C"
-  },
-  {
     "date": "2026-12-22",
     "headline": "Inter – Lazio (Supercoppa) at San Siro and Max Pezzali at Unipol Dome, both at 21:00",
     "taxi": "San Siro exits around 23:00, up to 23:45 with extra time and penalties; Santa Giulia exits around 23:30.",
     "linate": "Christmas departures busy, plus some Lazio fans from Rome.",
-    "weather": "Mostly cloudy, some rain possible, 4–8°C"
+    "weather": "Cloudy, rain possible, 4–8°C"
   },
   {
     "date": "2026-12-23",
@@ -53,6 +46,13 @@
     "headline": "No big events; holiday travel between Christmas and New Year",
     "taxi": "Light demand; some station and airport trips and shoppers in the centre.",
     "linate": "Some late Christmas returns and New Year departures.",
+    "weather": ""
+  },
+  {
+    "date": "2026-12-29",
+    "headline": "Max Pezzali at Unipol Dome at 21:00, in a quiet week between Christmas and New Year",
+    "taxi": "Santa Giulia exits around 23:30; otherwise light demand with some station and airport trips.",
+    "linate": "Steady New Year departures and late Christmas returns.",
     "weather": ""
   }
 ]
