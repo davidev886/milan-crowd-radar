@@ -1,58 +1,58 @@
 [
-  {
-    "date": "2026-12-22",
-    "headline": "Inter – Lazio (Supercoppa) at San Siro and Max Pezzali at Unipol Dome, both at 21:00",
-    "taxi": "San Siro exits around 23:00, up to 23:45 with extra time and penalties; Santa Giulia exits around 23:30.",
-    "linate": "Christmas departures busy, plus some Lazio fans from Rome.",
-    "weather": "Cloudy, rain possible, 4–8°C"
-  },
-  {
-    "date": "2026-12-23",
-    "headline": "Christmas getaway day, with Max Pezzali at Unipol Dome at 21:00",
-    "taxi": "Station and airport runs all day; centre busy with last-minute shoppers; Santa Giulia exits around 23:30.",
-    "linate": "Christmas departures at their busiest; allow extra time.",
-    "weather": "Variable cloud, 6–10°C"
-  },
-  {
-    "date": "2026-12-24",
-    "headline": "Christmas Eve getaway, with last departures and last-minute shopping",
-    "taxi": "Station and airport runs in the morning and early afternoon; fewer taxis likely in the evening, so book ahead.",
-    "linate": "Busy until mid-afternoon, then quieter.",
-    "weather": "Some sun, 4–12°C"
-  },
-  {
-    "date": "2026-12-25",
-    "headline": "Christmas Day: quiet city, with few taxis around",
-    "taxi": "Lunchtime and early-evening family trips; book ahead.",
-    "linate": "Quieter than the days before.",
-    "weather": "Some cloud, 3–10°C"
-  },
-  {
-    "date": "2026-12-26",
-    "headline": "Public holiday (Santo Stefano), with Max Pezzali at Unipol Dome at 21:00",
-    "taxi": "Santa Giulia exits around 23:30; fewer taxis likely on the holiday, so book ahead.",
-    "linate": "Holiday travel steady; the bigger return wave is on Sunday.",
-    "weather": "Cold morning, 1–10°C"
-  },
-  {
-    "date": "2026-12-27",
-    "headline": "Christmas returns, with Max Pezzali at Unipol Dome at 21:00",
-    "taxi": "Station and airport arrivals from the afternoon into the evening; Santa Giulia exits around 23:30.",
-    "linate": "Return flights busy, especially in the afternoon and evening.",
-    "weather": "Cloud or rain uncertain, 1–8°C"
-  },
-  {
-    "date": "2026-12-28",
-    "headline": "No big events; holiday travel between Christmas and New Year",
-    "taxi": "Light demand; some station and airport trips and shoppers in the centre.",
-    "linate": "Some late Christmas returns and New Year departures.",
-    "weather": ""
-  },
-  {
-    "date": "2026-12-29",
-    "headline": "Max Pezzali at Unipol Dome at 21:00, in a quiet week between Christmas and New Year",
-    "taxi": "Santa Giulia exits around 23:30; otherwise light demand with some station and airport trips.",
-    "linate": "Steady New Year departures and late Christmas returns.",
-    "weather": ""
-  }
+ {
+  "date": "2026-12-23",
+  "headline": "Christmas getaway day, with Max Pezzali at Unipol Dome at 21:00",
+  "taxi": "Stations and Linate busy all day; Santa Giulia (SE) from 23:30 after the show",
+  "linate": "Heavy departures for Christmas, busiest in the afternoon and evening",
+  "weather": "Dry, high pressure from mid-week"
+ },
+ {
+  "date": "2026-12-24",
+  "headline": "Christmas Eve getaway, with last departures and last-minute shopping",
+  "taxi": "Centre shops until early evening, then quiet; few taxis late at night",
+  "linate": "Busy morning departures, then quieter",
+  "weather": "Dry, high pressure, cold mornings"
+ },
+ {
+  "date": "2026-12-25",
+  "headline": "Christmas Day: quiet city, with few taxis around",
+  "taxi": "Low demand but thin supply; book ahead for lunch trips",
+  "linate": "Light traffic",
+  "weather": "Dry, high pressure, cold mornings"
+ },
+ {
+  "date": "2026-12-26",
+  "headline": "Public holiday (Santo Stefano), with Max Pezzali at Unipol Dome at 21:00",
+  "taxi": "Santa Giulia (SE) from 23:30 after the show",
+  "linate": "Some returns and ski departures",
+  "weather": "Dry, high pressure, cold mornings"
+ },
+ {
+  "date": "2026-12-27",
+  "headline": "Christmas returns, with Max Pezzali at Unipol Dome at 21:00",
+  "taxi": "Stations and Linate in the evening; Santa Giulia (SE) from 23:30",
+  "linate": "Busy arrivals as people return after Christmas",
+  "weather": ""
+ },
+ {
+  "date": "2026-12-28",
+  "headline": "No big events; holiday travel between Christmas and New Year",
+  "taxi": "Normal, lighter than usual",
+  "linate": "Steady holiday traffic",
+  "weather": ""
+ },
+ {
+  "date": "2026-12-29",
+  "headline": "Max Pezzali at Unipol Dome at 21:00, in a quiet week between Christmas and New Year",
+  "taxi": "Santa Giulia (SE) from 23:30 after the show",
+  "linate": "Steady holiday traffic",
+  "weather": ""
+ },
+ {
+  "date": "2026-12-30",
+  "headline": "Max Pezzali at Unipol Dome at 21:00, the day before New Year's Eve",
+  "taxi": "Santa Giulia (SE) from 23:30 after the show",
+  "linate": "Arrivals for New Year's Eve begin",
+  "weather": ""
+ }
 ]
