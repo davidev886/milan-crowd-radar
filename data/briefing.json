@@ -1,58 +1,58 @@
 [
  {
-  "date": "2026-12-23",
-  "headline": "Christmas getaway day, with Max Pezzali at Unipol Dome at 21:00",
-  "taxi": "Stations and Linate busy all day; Santa Giulia (SE) from 23:30 after the show",
-  "linate": "Heavy departures for Christmas, busiest in the afternoon and evening",
-  "weather": "Dry, high pressure from mid-week"
- },
- {
   "date": "2026-12-24",
-  "headline": "Christmas Eve getaway, with last departures and last-minute shopping",
-  "taxi": "Centre shops until early evening, then quiet; few taxis late at night",
-  "linate": "Busy morning departures, then quieter",
-  "weather": "Dry, high pressure, cold mornings"
+  "headline": "Christmas Eve getaway: Linate busy all day, no concerts or matches tonight.",
+  "taxi": "Stations and Linate in the morning and early afternoon; quiet city from about 20:00 as restaurants fill.",
+  "linate": "Peak departures for the holidays; allow extra time at security.",
+  "weather": "Morning fog, then some sun; 4–12°C"
  },
  {
   "date": "2026-12-25",
-  "headline": "Christmas Day: quiet city, with few taxis around",
-  "taxi": "Low demand but thin supply; book ahead for lunch trips",
-  "linate": "Light traffic",
-  "weather": "Dry, high pressure, cold mornings"
+  "headline": "Christmas Day: quiet city, reduced public transport.",
+  "taxi": "Few cabs on the road; short waits for lunch trips and evening returns from family visits.",
+  "linate": "Light traffic; some arrivals in the evening.",
+  "weather": "Fog early, then sunny; up to 12°C"
  },
  {
   "date": "2026-12-26",
-  "headline": "Public holiday (Santo Stefano), with Max Pezzali at Unipol Dome at 21:00",
-  "taxi": "Santa Giulia (SE) from 23:30 after the show",
-  "linate": "Some returns and ski departures",
-  "weather": "Dry, high pressure, cold mornings"
+  "headline": "Santo Stefano plus Max Pezzali at Unipol Dome tonight.",
+  "taxi": "Santa Giulia and Rogoredo after the show, around 23:30.",
+  "linate": "Moderate: holiday travel and fans from outside Milan.",
+  "weather": "Sunny, cooler; 1–10°C"
  },
  {
   "date": "2026-12-27",
-  "headline": "Christmas returns, with Max Pezzali at Unipol Dome at 21:00",
-  "taxi": "Stations and Linate in the evening; Santa Giulia (SE) from 23:30",
-  "linate": "Busy arrivals as people return after Christmas",
-  "weather": ""
+  "headline": "End of the Christmas weekend: return flights, and Max Pezzali at Unipol Dome tonight.",
+  "taxi": "Linate and Centrale in the afternoon and evening; Santa Giulia around 23:30.",
+  "linate": "Busy with returns from midday to late evening.",
+  "weather": "Cloudier, 1–8°C"
  },
  {
   "date": "2026-12-28",
-  "headline": "No big events; holiday travel between Christmas and New Year",
-  "taxi": "Normal, lighter than usual",
-  "linate": "Steady holiday traffic",
+  "headline": "Quiet working day between the holidays.",
+  "taxi": "Normal demand.",
+  "linate": "Normal traffic.",
   "weather": ""
  },
  {
   "date": "2026-12-29",
-  "headline": "Max Pezzali at Unipol Dome at 21:00, in a quiet week between Christmas and New Year",
-  "taxi": "Santa Giulia (SE) from 23:30 after the show",
-  "linate": "Steady holiday traffic",
+  "headline": "Max Pezzali at Unipol Dome tonight.",
+  "taxi": "Santa Giulia and Rogoredo around 23:30.",
+  "linate": "Some fans flying in; otherwise normal.",
   "weather": ""
  },
  {
   "date": "2026-12-30",
-  "headline": "Max Pezzali at Unipol Dome at 21:00, the day before New Year's Eve",
-  "taxi": "Santa Giulia (SE) from 23:30 after the show",
-  "linate": "Arrivals for New Year's Eve begin",
+  "headline": "Max Pezzali at Unipol Dome tonight.",
+  "taxi": "Santa Giulia and Rogoredo around 23:30.",
+  "linate": "Some departures for New Year's; moderate.",
+  "weather": ""
+ },
+ {
+  "date": "2026-12-31",
+  "headline": "New Year's Eve: Piazza Duomo concert and BIG&BANG party at Unipol Dome; taxis very scarce after midnight.",
+  "taxi": "Centre and Santa Giulia from 00:15 to 02:30; book rides home early.",
+  "linate": "Moderate: arrivals for the Duomo concert in the afternoon.",
   "weather": ""
  }
 ]
