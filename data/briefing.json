@@ -1,31 +1,24 @@
 [
  {
-  "date": "2026-12-24",
-  "headline": "Christmas Eve getaway: Linate busy all day, no concerts or matches tonight.",
-  "taxi": "Stations and Linate in the morning and early afternoon; quiet city from about 20:00 as restaurants fill.",
-  "linate": "Peak departures for the holidays; allow extra time at security.",
-  "weather": "Morning fog, then some sun; 4–12°C"
- },
- {
   "date": "2026-12-25",
-  "headline": "Christmas Day: quiet city, reduced public transport.",
-  "taxi": "Few cabs on the road; short waits for lunch trips and evening returns from family visits.",
-  "linate": "Light traffic; some arrivals in the evening.",
-  "weather": "Fog early, then sunny; up to 12°C"
+  "headline": "Christmas Day: quiet city, but ATM stops at 19:30.",
+  "taxi": "Short lunch trips; demand jumps after 19:30 when metro and buses stop, for returns from family visits.",
+  "linate": "Light traffic; some evening arrivals.",
+  "weather": "Fog early, then sunny; up to 12–13°C"
  },
  {
   "date": "2026-12-26",
   "headline": "Santo Stefano plus Max Pezzali at Unipol Dome tonight.",
   "taxi": "Santa Giulia and Rogoredo after the show, around 23:30.",
   "linate": "Moderate: holiday travel and fans from outside Milan.",
-  "weather": "Sunny, cooler; 1–10°C"
+  "weather": "Sunny, a little cooler; fog possible early"
  },
  {
   "date": "2026-12-27",
   "headline": "End of the Christmas weekend: return flights, and Max Pezzali at Unipol Dome tonight.",
   "taxi": "Linate and Centrale in the afternoon and evening; Santa Giulia around 23:30.",
   "linate": "Busy with returns from midday to late evening.",
-  "weather": "Cloudier, 1–8°C"
+  "weather": "Dry, slightly cooler; fog possible"
  },
  {
   "date": "2026-12-28",
@@ -51,8 +44,15 @@
  {
   "date": "2026-12-31",
   "headline": "New Year's Eve: Piazza Duomo concert and BIG&BANG party at Unipol Dome; taxis very scarce after midnight.",
-  "taxi": "Centre and Santa Giulia from 00:15 to 02:30; book rides home early.",
+  "taxi": "Duomo metro closes from about 17:30; centre and Santa Giulia busiest 00:15–02:30, metro until about 02:00.",
   "linate": "Moderate: arrivals for the Duomo concert in the afternoon.",
+  "weather": ""
+ },
+ {
+  "date": "2027-01-01",
+  "headline": "New Year's Day: late, slow start, then the long weekend begins.",
+  "taxi": "Early-hours returns from parties until about 04:00; quiet daytime.",
+  "linate": "Moderate departures for the long weekend.",
   "weather": ""
  }
 ]

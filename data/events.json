@@ -146,8 +146,8 @@
   "outside": "Medium",
   "taxi": 3,
   "linate": 4,
-  "peak": "Getaway 23–24 Dec, return 27 Dec",
-  "tip": "Airport demand high around the holidays; book early.",
+  "peak": "Return flights Sun 27 Dec",
+  "tip": "ATM runs only 07:00–19:30 on Christmas Day, with no night buses, so evening taxis are scarce. Airport demand high; book early.",
   "status": "Fixed holiday",
   "source": "https://en.wikipedia.org/wiki/Public_holidays_in_Italy"
  },
@@ -251,7 +251,7 @@
   "start": "2026-12-31",
   "end": "2026-12-31",
   "when": "Thu 31 Dec",
-  "time": "20:30 – 01:45",
+  "time": "20:30 – late",
   "name": "New Year's Eve free concert, Piazza Duomo",
   "venue": "Piazza Duomo",
   "zone": "Centre",
@@ -261,9 +261,9 @@
   "taxi": 4,
   "linate": 3,
   "peak": "00:15 – 02:30",
-  "tip": "Free, but booking is mandatory (TicketOne) and places are limited. Duomo metro station may close; ATM's night hours are not out yet. Expect road closures and very high demand after midnight.",
+  "tip": "Free, booking mandatory (TicketOne). Duomo metro station closes from about 17:30; metro runs late, last trains from the centre around 02:00. Road closures and very high taxi demand after midnight.",
   "status": "Confirmed",
-  "source": "https://moveo.telepass.com/capodanno-2027-milano-come-arrivare-piazza-duomo/"
+  "source": "https://www.mentelocale.it/milano/151341-natale-2026-capodanno-2027-ed-epifania-a-milano-orari-atm-di-metro-bus-tram-e-parcheggi-durante-le-feste.htm"
  },
  {
   "id": "capodanno_ponte",
