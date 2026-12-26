@@ -1,24 +1,5 @@
 [
  {
-  "id": "cremonini_20261218",
-  "start": "2026-12-18",
-  "end": "2026-12-18",
-  "when": "Fri 18 Dec",
-  "time": "21:00",
-  "name": "Cesare Cremonini – 'Amatour'",
-  "venue": "Unipol Forum, Assago",
-  "zone": "Assago (SW)",
-  "category": "Concert",
-  "crowd": "Arena show (about 12k)",
-  "outside": "Medium",
-  "taxi": 3,
-  "linate": 1,
-  "peak": "Exits around 23:00",
-  "tip": "Book a ride home from Assago before the encore; M2 Assago Forum gets crowded.",
-  "status": "Confirmed",
-  "source": "https://www.songkick.com/concerts/43400101-cesare-cremonini-at-unipol-forum"
- },
- {
   "id": "cremonini_20261219",
   "start": "2026-12-19",
   "end": "2026-12-19",
@@ -508,7 +489,7 @@
   "taxi": 2,
   "linate": 5,
   "peak": "All day; flights 07:00–10:00 and 18:00–21:00 protected",
-  "tip": "Linate's own control tower staff are also called out. Check your flight the day before; expect cancellations and rebooking queues.",
+  "tip": "Linate's own ENAV airport staff are also called out, plus Techno Sky maintenance. Check your flight the day before; expect cancellations and rebooking queues.",
   "status": "In MIT strike register; may be revoked",
   "source": "https://www.sicurauto.it/news/traffico-e-viabilita/sciopero-trasporti-gennaio-2027-gli-stop-di-bus-treni-e-aerei/"
  },
@@ -584,9 +565,9 @@
   "taxi": 2,
   "linate": 2,
   "peak": "Wed 20 Jan, if ATM or Trenord join",
-  "tip": "A second strike by the same unions is listed for 21–22 Jan (unconfirmed). ATM and Trenord have not said whether they will join; check nearer the time.",
+  "tip": "One calendar says the second strike listed for 21–22 Jan was revoked on 14 Dec. ATM and Trenord are not named for the local transport part on Wed 20 Jan; check nearer the time.",
   "status": "Announced; may be revoked",
-  "source": "https://www.missionline.it/scioperi-trasporti-gennaio-2027-calendario-date-orari/"
+  "source": "https://pixidia.com/it/sciopero-italia-tregua-natale-franchigia-7-gennaio-2027/"
  },
  {
   "id": "milano_home_2027",
@@ -736,9 +717,9 @@
   "taxi": 4,
   "linate": 2,
   "peak": "About 2 hours after kick-off",
-  "tip": "Provisional date; the match may move within the same weekend.",
-  "status": "Date and time TBC",
-  "source": "https://www.dazn.com/it-IT/news/altro/calendario-milan-serie-a/5ww4vfpq8qnw1qtgn20dfp81s"
+  "tip": "Date listed by AC Milan; kick-off time not yet set.",
+  "status": "Time TBC",
+  "source": "https://www.acmilan.com/it/match-center/2026-27-serie-a-ac-milan-juventus-fc-8nx9tzbb2aozyzlgk00r8213o"
  },
  {
   "id": "tedua_20270131",
