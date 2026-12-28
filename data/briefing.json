@@ -1,58 +1,58 @@
 [
  {
-  "date": "2026-12-27",
-  "headline": "Last day of the Christmas weekend: return flights, and Max Pezzali at Unipol Dome tonight.",
-  "taxi": "Linate and Centrale from midday to evening; Santa Giulia and Rogoredo around 23:30.",
-  "linate": "Busy with holiday returns from midday to late evening.",
-  "weather": "Dry, fog on the plain, -2–6°C"
- },
- {
   "date": "2026-12-28",
-  "headline": "Quiet working day between the holidays.",
-  "taxi": "Normal demand.",
-  "linate": "Normal traffic, some late returns.",
-  "weather": "Dry, some high cloud, 0–8°C"
+  "headline": "Quiet holiday-week Monday: no big events, light post-Christmas travel.",
+  "taxi": "Normal demand; city quieter than usual with offices closed.",
+  "linate": "Steady holiday departures and returns, no special peak.",
+  "weather": "Dry, some cloud, 0–8°C"
  },
  {
   "date": "2026-12-29",
-  "headline": "Max Pezzali at Unipol Dome tonight.",
-  "taxi": "Santa Giulia and Rogoredo around 23:30.",
-  "linate": "Some fans flying in; otherwise normal.",
-  "weather": "Grey, low cloud in the morning, 0–5°C"
+  "headline": "Max Pezzali at Unipol Dome Santa Giulia (21:00).",
+  "taxi": "Santa Giulia / Rogoredo around 23:30 exit.",
+  "linate": "Normal holiday traffic; some fans fly in from elsewhere in Italy.",
+  "weather": "Overcast, morning mist, 0–6°C"
  },
  {
   "date": "2026-12-30",
-  "headline": "Max Pezzali at Unipol Dome tonight; light rain possible in the evening.",
-  "taxi": "Santa Giulia and Rogoredo around 23:30; rain may add demand.",
-  "linate": "Some departures for New Year's; moderate.",
-  "weather": "Cloudy, light rain possible from evening, 2–6°C"
+  "headline": "Max Pezzali at Unipol Dome Santa Giulia (21:00).",
+  "taxi": "Santa Giulia / Rogoredo around 23:30 exit; first rain may lift demand in the evening.",
+  "linate": "Arrivals for New Year's Eve begin.",
+  "weather": "Cloud increasing, light rain possible from evening, 2–6°C"
  },
  {
   "date": "2026-12-31",
-  "headline": "New Year's Eve: Piazza Duomo concert and BIG&BANG party at Unipol Dome; taxis very scarce after midnight.",
-  "taxi": "Duomo metro closes from about 17:30; centre and Santa Giulia busiest 00:15–02:30, metro until about 02:00.",
-  "linate": "Moderate: arrivals for the Duomo concert in the afternoon.",
-  "weather": "Grey with scattered rain, 1–6°C"
+  "headline": "New Year's Eve: free concert in Piazza Duomo plus BIG&BANG at Unipol Dome.",
+  "taxi": "Very scarce after midnight, Centre and Santa Giulia 00:15–02:30; book early. Duomo metro closes from ~17:30.",
+  "linate": "New Year arrivals during the day.",
+  "weather": "Grey with scattered rain (provisional), 1–6°C"
  },
  {
   "date": "2027-01-01",
-  "headline": "New Year's Day: late, slow start, then the long weekend begins.",
-  "taxi": "Early-hours returns from parties until about 04:00; quiet daytime.",
-  "linate": "Moderate departures for the long weekend.",
-  "weather": "Showers early, clearing, colder"
+  "headline": "New Year's Day holiday: reduced transport, long weekend begins.",
+  "taxi": "Early-morning demand after the parties, then a quiet day.",
+  "linate": "Long-weekend travel; busy afternoon and evening.",
+  "weather": "Clearing during the day, a bit colder"
  },
  {
   "date": "2027-01-02",
-  "headline": "Long weekend Saturday; no big events listed.",
-  "taxi": "Normal weekend demand.",
-  "linate": "Moderate holiday traffic.",
+  "headline": "Long weekend Saturday: holiday travel continues.",
+  "taxi": "Normal Saturday demand in the Centre.",
+  "linate": "Long-weekend traffic, both directions.",
   "weather": ""
  },
  {
   "date": "2027-01-03",
-  "headline": "End of the long weekend: Inter – Sassuolo at lunchtime, holiday returns and Max Pezzali at Unipol Dome.",
-  "taxi": "San Siro 10:30–12:30 and 14:30–15:30; Linate in the afternoon; Santa Giulia around 23:30.",
-  "linate": "Busy with holiday returns from midday.",
+  "headline": "Busiest day: Inter–Sassuolo (12:30), Max Pezzali at Unipol Dome and long-weekend returns.",
+  "taxi": "San Siro exits 14:30–15:30, then Santa Giulia ~23:30; airport runs all afternoon.",
+  "linate": "Heavy returns from the long weekend, afternoon and evening.",
+  "weather": ""
+ },
+ {
+  "date": "2027-01-04",
+  "headline": "Max Pezzali at Unipol Dome Santa Giulia (21:00).",
+  "taxi": "Santa Giulia / Rogoredo around 23:30 exit.",
+  "linate": "Holiday returns continue ahead of Epiphany.",
   "weather": ""
  }
 ]
