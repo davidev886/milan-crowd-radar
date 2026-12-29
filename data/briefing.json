@@ -1,12 +1,5 @@
 [
  {
-  "date": "2026-12-28",
-  "headline": "Quiet holiday-week Monday: no big events, light post-Christmas travel.",
-  "taxi": "Normal demand; city quieter than usual with offices closed.",
-  "linate": "Steady holiday departures and returns, no special peak.",
-  "weather": "Dry, some cloud, 0–8°C"
- },
- {
   "date": "2026-12-29",
   "headline": "Max Pezzali at Unipol Dome Santa Giulia (21:00).",
   "taxi": "Santa Giulia / Rogoredo around 23:30 exit.",
@@ -15,24 +8,24 @@
  },
  {
   "date": "2026-12-30",
-  "headline": "Max Pezzali at Unipol Dome Santa Giulia (21:00).",
-  "taxi": "Santa Giulia / Rogoredo around 23:30 exit; first rain may lift demand in the evening.",
+  "headline": "Max Pezzali at Unipol Dome Santa Giulia (21:00), first rain in the evening.",
+  "taxi": "Santa Giulia / Rogoredo around 23:30 exit; evening rain lifts demand city-wide.",
   "linate": "Arrivals for New Year's Eve begin.",
-  "weather": "Cloud increasing, light rain possible from evening, 2–6°C"
+  "weather": "Cloud increasing, light rain from late afternoon, 2–6°C"
  },
  {
   "date": "2026-12-31",
   "headline": "New Year's Eve: free concert in Piazza Duomo plus BIG&BANG at Unipol Dome.",
   "taxi": "Very scarce after midnight, Centre and Santa Giulia 00:15–02:30; book early. Duomo metro closes from ~17:30.",
   "linate": "New Year arrivals during the day.",
-  "weather": "Grey with scattered rain (provisional), 1–6°C"
+  "weather": "Grey with scattered rain, 1–6°C"
  },
  {
   "date": "2027-01-01",
   "headline": "New Year's Day holiday: reduced transport, long weekend begins.",
   "taxi": "Early-morning demand after the parties, then a quiet day.",
   "linate": "Long-weekend travel; busy afternoon and evening.",
-  "weather": "Clearing during the day, a bit colder"
+  "weather": "Showers early, improving, a bit colder"
  },
  {
   "date": "2027-01-02",
@@ -53,6 +46,13 @@
   "headline": "Max Pezzali at Unipol Dome Santa Giulia (21:00).",
   "taxi": "Santa Giulia / Rogoredo around 23:30 exit.",
   "linate": "Holiday returns continue ahead of Epiphany.",
+  "weather": ""
+ },
+ {
+  "date": "2027-01-05",
+  "headline": "AC Milan – Fiorentina at San Siro (20:45) on Epiphany eve.",
+  "taxi": "San Siro exits 22:40–23:30.",
+  "linate": "Pre-Epiphany travel, some returns.",
   "weather": ""
  }
 ]

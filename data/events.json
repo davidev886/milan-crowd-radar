@@ -1,24 +1,5 @@
 [
  {
-  "id": "cremonini_20261221",
-  "start": "2026-12-21",
-  "end": "2026-12-21",
-  "when": "Mon 21 Dec",
-  "time": "21:00",
-  "name": "Cesare Cremonini – 'Amatour'",
-  "venue": "Unipol Forum, Assago",
-  "zone": "Assago (SW)",
-  "category": "Concert",
-  "crowd": "Arena show (about 12k)",
-  "outside": "Medium",
-  "taxi": 3,
-  "linate": 1,
-  "peak": "Exits around 23:00",
-  "tip": "Book a ride home from Assago before the encore; M2 Assago Forum gets crowded.",
-  "status": "Confirmed",
-  "source": "https://www.songkick.com/concerts/43400101-cesare-cremonini-at-unipol-forum"
- },
- {
   "id": "inter_lazio_supercoppa",
   "start": "2026-12-22",
   "end": "2026-12-22",
@@ -798,25 +779,6 @@
   "source": "https://www.cosafareamilano.it/events/deejay-time/"
  },
  {
-  "id": "sfera_20270206",
-  "start": "2027-02-06",
-  "end": "2027-02-06",
-  "when": "Sat 6 Feb",
-  "time": "Evening",
-  "name": "Sfera Ebbasta",
-  "venue": "Unipol Dome Santa Giulia",
-  "zone": "Santa Giulia (SE)",
-  "category": "Concert",
-  "crowd": "Up to 16,000 per night",
-  "outside": "Medium",
-  "taxi": 3,
-  "linate": 1,
-  "peak": "Exit ~23:30",
-  "tip": "Book a ride home before the encore.",
-  "status": "Announced",
-  "source": "https://www.milanofree.it/milano/eventi/concerti-a-milano-2027-calendario-date-e-biglietti-dei-live.html"
- },
- {
   "id": "mido_2027",
   "start": "2027-02-06",
   "end": "2027-02-08",
@@ -834,6 +796,25 @@
   "tip": "International visitors: Linate busy Fri evening and Mon afternoon.",
   "status": "Announced",
   "source": "https://www.hotelgardeniafiera.com/en/post/fiera-milano-rho-calendar-2026-2027"
+ },
+ {
+  "id": "sfera_20270206",
+  "start": "2027-02-06",
+  "end": "2027-02-06",
+  "when": "Sat 6 Feb",
+  "time": "Evening",
+  "name": "Sfera Ebbasta",
+  "venue": "Unipol Dome Santa Giulia",
+  "zone": "Santa Giulia (SE)",
+  "category": "Concert",
+  "crowd": "Up to 16,000 per night",
+  "outside": "Medium",
+  "taxi": 3,
+  "linate": 1,
+  "peak": "Exit ~23:30",
+  "tip": "Book a ride home before the encore.",
+  "status": "Announced",
+  "source": "https://www.milanofree.it/milano/eventi/concerti-a-milano-2027-calendario-date-e-biglietti-dei-live.html"
  },
  {
   "id": "inter_cagliari",
