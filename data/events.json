@@ -1,24 +1,5 @@
 [
  {
-  "id": "pezzali_20261223",
-  "start": "2026-12-23",
-  "end": "2026-12-23",
-  "when": "Wed 23 Dec",
-  "time": "21:00",
-  "name": "Max Pezzali – 'Max Forever'",
-  "venue": "Unipol Dome Santa Giulia",
-  "zone": "Santa Giulia (SE)",
-  "category": "Concert",
-  "crowd": "Up to 16,000 per night",
-  "outside": "High",
-  "taxi": 3,
-  "linate": 2,
-  "peak": "Exit ~23:30 on show nights",
-  "tip": "Fans travel in from all over Italy over the holidays; pickups near Rogoredo",
-  "status": "Confirmed",
-  "source": "https://www.mentelocale.it/milano/131567-max-pezzali-concerto-unipol-dome-milano-max-forever-stessa-storia-stesso-posto-stesso-bar.htm"
- },
- {
   "id": "natale_2026",
   "start": "2026-12-24",
   "end": "2026-12-27",
@@ -137,7 +118,7 @@
   "start": "2026-12-31",
   "end": "2026-12-31",
   "when": "Thu 31 Dec",
-  "time": "20:30 – late",
+  "time": "20:30 – 01:45",
   "name": "New Year's Eve free concert, Piazza Duomo",
   "venue": "Piazza Duomo",
   "zone": "Centre",
@@ -147,9 +128,9 @@
   "taxi": 4,
   "linate": 3,
   "peak": "00:15 – 02:30",
-  "tip": "Free, booking mandatory (TicketOne). Duomo metro station closes from about 17:30; metro runs late, last trains from the centre around 02:00. Road closures and very high taxi demand after midnight.",
+  "tip": "Free, booking mandatory (TicketOne). Duomo metro closes from about 17:30; roads around the Duomo closed 18:00–02:30; metro runs until about 02:00, then night buses. Very high taxi demand after midnight.",
   "status": "Confirmed",
-  "source": "https://www.mentelocale.it/milano/151341-natale-2026-capodanno-2027-ed-epifania-a-milano-orari-atm-di-metro-bus-tram-e-parcheggi-durante-le-feste.htm"
+  "source": "https://www.ilgiorno.it/milano/cronaca/capodanno-in-duomo-le-regole-2c8a364d"
  },
  {
   "id": "capodanno_ponte",
