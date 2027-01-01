@@ -1,58 +1,58 @@
 [
  {
-  "date": "2026-12-31",
-  "headline": "New Year's Eve: Piazza Duomo concert (20,000) and the Unipol Dome party make after-midnight the peak of the week.",
-  "taxi": "Centre from 22:00 (roads shut 18:00–02:30); huge demand 00:15–02:30 around Duomo and Santa Giulia. Book the ride home early.",
-  "linate": "Quiet daytime departures; few late arrivals.",
-  "weather": "Light rain in the morning, clearing later; fog overnight, about 5°C"
- },
- {
   "date": "2027-01-01",
   "headline": "New Year's Day holiday starts the long weekend; slow morning, steady airport traffic.",
-  "taxi": "Early-hours rush home until ~03:00, then quiet; holiday transport timetable.",
+  "taxi": "Early-hours rush home until ~03:00, then quiet; holiday transport timetable all day.",
   "linate": "Moderate: holiday departures and returns.",
-  "weather": "Partly sunny after fog; rain possible overnight"
+  "weather": "Dry with fog in the morning; showers possible from evening"
  },
  {
   "date": "2027-01-02",
   "headline": "Long weekend Saturday: holiday travel, no big events.",
   "taxi": "Light city demand; normal Saturday evening.",
   "linate": "Busy with holiday travel.",
-  "weather": "Colder; showers possible"
+  "weather": "Unsettled, a few showers; turning colder"
  },
  {
   "date": "2027-01-03",
   "headline": "Busiest day: Inter – Sassuolo at 12:30, Max Pezzali at Unipol Dome at 21:00 and long-weekend returns.",
   "taxi": "San Siro 14:30–15:30 after the match; Santa Giulia/Rogoredo ~23:30.",
   "linate": "High: holiday return flights through the afternoon and evening.",
-  "weather": "Cold; rain or sleet possible"
+  "weather": "Arctic air arriving; rain or sleet possible, cold"
  },
  {
   "date": "2027-01-04",
   "headline": "Max Pezzali at Unipol Dome in the evening.",
   "taxi": "Santa Giulia/Rogoredo ~23:30.",
   "linate": "Normal to moderate; post-holiday returns.",
-  "weather": ""
+  "weather": "Very cold, well below average"
  },
  {
   "date": "2027-01-05",
   "headline": "AC Milan – Fiorentina at San Siro, 20:45.",
   "taxi": "San Siro arrivals 18:45–20:45, exits 22:45–23:45.",
   "linate": "Normal; Epiphany eve departures.",
-  "weather": ""
+  "weather": "Cold, below average"
  },
  {
   "date": "2027-01-06",
   "headline": "Epiphany holiday plus Max Pezzali at Unipol Dome.",
-  "taxi": "Reduced transport by day; Santa Giulia ~23:30.",
+  "taxi": "Holiday transport by day; Santa Giulia ~23:30.",
   "linate": "Moderate: end-of-holiday returns.",
-  "weather": ""
+  "weather": "Cold, below average"
  },
  {
   "date": "2027-01-07",
   "headline": "Quiet first working day after the holidays.",
   "taxi": "Normal weekday demand.",
   "linate": "Busy with business travel restarting.",
+  "weather": ""
+ },
+ {
+  "date": "2027-01-08",
+  "headline": "Max Pezzali at Unipol Dome in the evening.",
+  "taxi": "Santa Giulia/Rogoredo ~23:30.",
+  "linate": "Normal Friday business departures.",
   "weather": ""
  }
 ]
